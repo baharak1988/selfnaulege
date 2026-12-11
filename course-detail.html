@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>جزئیات دوره آموزشی - آوای درون</title>
+  <meta name="description" content="جزئیات دوره آموزشی، سرفصل‌ها، دستاوردها و ثبت‌نام مستقیم در پلتفرم آوای درون." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col">
+
+  <!-- TopAppBar -->
+  <header class="sticky top-0 z-50 glass-surface border-b border-outline-variant/15 shadow-sm transition-all duration-300">
+    <div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+      <div class="flex items-center gap-8">
+        <a class="text-headline-md font-headline-md font-extrabold text-primary flex items-center gap-2.5 shrink-0" href="index.html">
+          <span class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold shadow-sm">آ</span>
+          <span>آوای درون</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-6">
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="index.html">خانه</a>
+          <a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md whitespace-nowrap" href="courses.html">دوره‌ها</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="dashboard.html">مسیر رشد</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="about.html">درباره ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="magazine.html">مجله</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="contact.html">تماس با ما</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-3">
+        <div id="header-auth-area" class="flex items-center gap-4">
+          <a class="hidden md:inline-flex text-on-surface-variant hover:text-primary text-label-md font-label-md transition-colors duration-200" href="auth.html">ورود</a>
+          <a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-lg text-label-md font-label-md shadow-sm hover:opacity-95 transition-all duration-200" href="#register">شروع یادگیری</a>
+        </div>
+        <button type="button" aria-label="منوی موبایل" class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container transition-colors cursor-pointer" id="mobile-menu-btn">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex-col p-6" id="mobile-menu">
+    <div class="flex justify-between items-center mb-8">
+      <a href="index.html" class="text-headline-md font-extrabold text-primary">آوای درون</a>
+      <button type="button" aria-label="بستن منو" class="text-primary p-2 cursor-pointer" id="close-mobile-menu">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 text-xl font-semibold">
+      <a class="text-on-surface-variant" href="index.html">خانه</a>
+      <a class="text-primary" href="courses.html">دوره‌ها</a>
+      <a class="text-on-surface-variant" href="dashboard.html">مسیر رشد</a>
+      <a class="text-on-surface-variant" href="about.html">درباره ما</a>
+      <a class="text-on-surface-variant" href="magazine.html">مجله</a>
+      <a class="text-on-surface-variant" href="contact.html">تماس با ما</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-outline-variant flex flex-col gap-3">
+      <a class="w-full py-3 text-center rounded-xl bg-primary-container text-on-primary font-medium" href="auth.html">ورود / ثبت‌نام</a>
+    </div>
+  </div>
+
+  <!-- Main Content Canvas -->
+  <main id="course-detail-root" class="w-full flex-grow">
+    <!-- Hero Banner Section -->
+    <section class="relative bg-surface-container-high py-12 md:py-space-xl px-4 md:px-space-xl overflow-hidden">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-7 flex flex-col gap-6">
+          <div class="flex flex-wrap items-center gap-3">
+            <span id="cd-category" class="bg-secondary-container text-on-secondary-container px-3.5 py-1 rounded-full text-label-sm font-label-sm">ذهن‌آگاهی و آرامش درون</span>
+            <span class="text-on-surface-variant text-label-sm font-label-sm flex items-center gap-1">
+              <span class="material-symbols-outlined text-sm">schedule</span>
+              <span id="cd-duration">مدت دوره: ۲۴ ساعت</span>
+            </span>
+          </div>
+          <h1 id="cd-title" class="text-headline-lg md:text-headline-xl font-headline-xl text-primary">
+            هنر حضور در لحظه: دوره جامع هوش هیجانی و رهایی از استرس
+          </h1>
+          <p id="cd-description" class="text-body-md md:text-body-lg text-on-surface-variant">
+            سفر به اعماق درون برای شناخت الگوهای ذهنی، تسلط بر هیجانات پیچیده و دستیابی به آرامشی پایدار در دنیای پرمشغله امروز. با رویکردی تلفیقی از حکمت کهن و روان‌شناسی مدرن.
+          </p>
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <div class="flex items-center gap-2">
+              <img referrerpolicy="no-referrer" id="cd-instructor-avatar" class="w-12 h-12 rounded-full object-cover border-2 border-primary-container" alt="استاد دوره" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRLoQSS1naRfyGA8hEK6AgnV1UelOcRKKUQReV_jC_w1Me7lK5Tl46Bd1XASDWZuwAmwxUzUIk38ZyDbOickTckRj9sYZaty6R64fUVVTMdImtJhpk_8JopOBfkG7hy1OBtlOU7VZ9cdkY__OMqYODjy1Q7R6htXbJCbHz3K9jHey-du1QrmoyDe48TrPL3arRh_gmTq2cLcY-xQ6kfZ5s0KVZrcg46f7htJzvoAxi" />
+              <div>
+                <div id="cd-instructor-name" class="text-label-lg font-label-lg text-on-surface">دکتر سارا فرهادی</div>
+                <div id="cd-instructor-role" class="text-label-sm text-on-surface-variant">پژوهشگر ارشد ذهن‌آگاهی</div>
+              </div>
+            </div>
+            <div class="h-8 w-[1px] bg-outline-variant hidden sm:block"></div>
+            <div class="flex items-center gap-1 text-tertiary-container">
+              <span class="material-symbols-outlined material-symbols-filled">star</span>
+              <span id="cd-rating" class="text-label-lg font-label-lg text-on-surface tabular-nums">۴.۹</span>
+              <span id="cd-reviews-count" class="text-label-sm text-on-surface-variant">(۱۲۸ دیدگاه)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="bg-surface-container-lowest p-3 rounded-xl shadow-lg border border-surface-variant/40 relative">
+            <div class="relative rounded-lg overflow-hidden aspect-video">
+              <img referrerpolicy="no-referrer" id="cd-preview-img" class="w-full h-full object-cover" alt="پیش‌نمایش دوره" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQi0QGmqlsmkfA9LUwNPyYyRACoMX29iSvVuNOhDsPYdr9soOADZ7Kz8nPTzPxN1SjsV-7qvQslOnwyHpbkK1jE8B4FFM0U-xWDejDUiogGOQhf9TaAaSEJe96CSuLJ3wJLHWcohYnfc43i7mM_Ie0zqf4hh2FVH2D2w5MX_4mAIfhV_-xO7zQ58aJwDltumUcUmSqoe5Z9J5SDPig_LGKJLBEGVD2x8OJLtH06IY9" />
+              <div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+                <button type="button" id="cd-play-preview" aria-label="پخش معرفی دوره" class="w-16 h-16 rounded-full bg-surface text-primary flex items-center justify-center shadow-lg hover:scale-105 transition-transform duration-200 cursor-pointer">
+                  <span class="material-symbols-outlined material-symbols-filled text-3xl">play_arrow</span>
+                </button>
+              </div>
+            </div>
+            <div class="p-6 flex flex-col gap-4">
+              <div class="flex justify-between items-center">
+                <span class="text-label-md text-on-surface-variant">سرمایه‌گذاری روی رشد شخصی</span>
+                <span id="cd-card-price" class="text-headline-md font-headline-md text-primary font-bold tabular-nums">۳,۸۵۰,۰۰۰ تومان</span>
+              </div>
+              <button type="button" data-cd-enroll class="w-full bg-primary-container text-on-primary py-3.5 rounded-lg text-center text-label-lg font-label-lg shadow-sm hover:opacity-95 transition-all duration-200 cursor-pointer">
+                ثبت‌نام در دوره
+              </button>
+              <div class="text-center text-label-sm text-on-surface-variant">
+                گارانتی بازگشت وجه تا ۷ روز در صورت عدم رضایت
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Content & Details Grid -->
+    <div class="max-w-7xl mx-auto px-4 md:px-space-xl py-space-lg grid grid-cols-1 lg:grid-cols-12 gap-10">
+      <!-- Detailed Info -->
+      <div class="lg:col-span-8 flex flex-col gap-space-lg">
+        <!-- Outcomes Section -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30">
+          <h2 class="text-headline-md font-headline-md text-primary mb-6 flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary-container">verified</span>
+            دستاوردهای این دوره
+          </h2>
+          <div id="cd-outcomes" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <!-- Reflection Quote Breakout -->
+        <div class="bg-surface-container-high p-8 rounded-xl border-r-4 border-primary relative">
+          <span class="material-symbols-outlined text-4xl text-primary-container/40 absolute top-4 left-6">format_quote</span>
+          <p id="cd-quote-text" class="text-body-lg italic text-primary font-medium mb-3">
+            «تا زمانی که ناخودآگاه خود را به خودآگاه تبدیل نکنید، او زندگی شما را هدایت خواهد کرد و شما آن را سرنوشت خواهید نامید.»
+          </p>
+          <span id="cd-quote-author" class="text-label-md text-on-surface-variant">— کارل یونگ</span>
+        </div>
+
+        <!-- Syllabus Section -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30">
+          <h2 class="text-headline-md font-headline-md text-primary mb-6 flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary-container">menu_book</span>
+            سرفصل‌های آموزشی دوره
+          </h2>
+          <div id="cd-syllabus" class="flex flex-col gap-3">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+
+        <!-- Instructor Section -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30 flex flex-col md:flex-row gap-6 items-center">
+          <img referrerpolicy="no-referrer" id="cd-bio-avatar" class="w-32 h-32 rounded-full object-cover border-4 border-surface-container shrink-0" alt="استاد دوره" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRLoQSS1naRfyGA8hEK6AgnV1UelOcRKKUQReV_jC_w1Me7lK5Tl46Bd1XASDWZuwAmwxUzUIk38ZyDbOickTckRj9sYZaty6R64fUVVTMdImtJhpk_8JopOBfkG7hy1OBtlOU7VZ9cdkY__OMqYODjy1Q7R6htXbJCbHz3K9jHey-du1QrmoyDe48TrPL3arRh_gmTq2cLcY-xQ6kfZ5s0KVZrcg46f7htJzvoAxi" />
+          <div class="flex flex-col gap-3">
+            <h3 id="cd-bio-title" class="text-headline-md font-headline-md text-primary">درباره استاد: دکتر سارا فرهادی</h3>
+            <p id="cd-bio-text" class="text-body-sm text-on-surface-variant"></p>
+          </div>
+        </div>
+
+        <!-- Reviews Section -->
+        <div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30 space-y-6">
+          <h2 class="text-headline-md font-headline-md text-primary flex items-center gap-2">
+            <span class="material-symbols-outlined text-primary-container">forum</span>
+            نظرات دانشجویان دوره
+          </h2>
+          <div id="cd-reviews-list" class="flex flex-col gap-4">
+            <!-- Populated dynamically by app.js -->
+          </div>
+          <form id="cd-review-form" class="pt-4 border-t border-surface-variant/40 space-y-3">
+            <label for="cd-review-text" class="block text-label-md font-bold text-primary">تجربه خود از این دوره را بنویسید</label>
+            <textarea id="cd-review-text" rows="3" class="w-full bg-surface-container-low border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="دیدگاه ارزشمند شما..."></textarea>
+            <button type="submit" class="px-6 py-2.5 rounded-xl bg-primary-container text-on-primary text-label-md hover:bg-primary transition-colors cursor-pointer">ثبت دیدگاه</button>
+          </form>
+        </div>
+      </div>
+
+      <!-- Sticky Pricing & Registration Card -->
+      <div class="lg:col-span-4">
+        <div class="sticky top-24 bg-surface-container-lowest p-6 rounded-xl shadow-lg border border-primary/10 flex flex-col gap-6" id="register">
+          <div class="flex justify-between items-center pb-4 border-b border-surface-variant/40">
+            <span class="text-label-lg text-on-surface-variant">قیمت اصلی دوره</span>
+            <span id="cd-original-price" class="text-headline-md font-headline-md line-through text-outline tabular-nums">۴,۵۰۰,۰۰۰ تومان</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <span class="text-label-lg font-bold text-on-surface">با تخفیف ویژه</span>
+            <span id="cd-discount-price" class="text-headline-lg font-headline-lg text-primary font-bold tabular-nums">۳,۸۵۰,۰۰۰ تومان</span>
+          </div>
+          <div class="flex flex-col gap-3 pt-2">
+            <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary">check</span>
+              دسترسی مادام‌العمر به ویدیوها
+            </div>
+            <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary">check</span>
+              فایل‌های صوتی قابل دانلود
+            </div>
+            <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary">check</span>
+              گواهی پایان دوره معتبر
+            </div>
+            <div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+              <span class="material-symbols-outlined text-primary">check</span>
+              پشتیبانی اختصاصی و پرسش و پاسخ
+            </div>
+          </div>
+          <div class="flex flex-col gap-3">
+            <button type="button" data-cd-enroll class="w-full bg-primary-container text-on-primary py-4 rounded-xl text-center text-label-lg font-label-lg shadow-md hover:opacity-95 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer">
+              <span class="material-symbols-outlined">school</span>
+              <span>ثبت‌نام و شروع یادگیری</span>
+            </button>
+            <button type="button" data-cd-telegram class="w-full bg-secondary-container text-on-secondary-container py-3.5 rounded-xl text-center text-label-md font-label-md hover:opacity-90 transition-all duration-200 flex items-center justify-center gap-2 cursor-pointer">
+              <span class="material-symbols-outlined text-lg">send</span>
+              <span>سفارش مستقیم از طریق تلگرام</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-high mt-space-xl">
+    <div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col gap-space-md">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="text-headline-md font-headline-md font-bold text-primary">آوای درون</div>
+        <div class="flex flex-wrap justify-center gap-6">
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="about.html">درباره ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="contact.html">تماس با ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="terms.html">قوانین و مقررات</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="contact.html#faq">سوالات متداول</a>
+        </div>
+      </div>
+      <div class="pt-6 border-t border-outline-variant/30 text-center text-body-sm text-on-surface-variant">
+        تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

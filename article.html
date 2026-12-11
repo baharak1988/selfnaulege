@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>هنر زیستن در لحظه - مجله آوای درون</title>
+  <meta name="description" content="مطالعه مقالات عمیق و کاربردی در حوزه ذهن‌آگاهی، خودشناسی و رشد فردی در مجله آوای درون." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col">
+
+  <!-- TopAppBar -->
+  <header class="sticky top-0 z-50 glass-surface border-b border-outline-variant/15 shadow-sm transition-all duration-300">
+    <div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+      <a class="text-headline-md font-headline-md font-extrabold text-primary flex items-center gap-2.5 shrink-0" href="index.html">
+        <span class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold shadow-sm">آ</span>
+        <span>آوای درون</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="index.html">خانه</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="courses.html">دوره‌ها</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="dashboard.html">مسیر رشد</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="about.html">درباره ما</a>
+        <a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md whitespace-nowrap" href="magazine.html">مجله</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div id="header-auth-area" class="flex items-center gap-3">
+          <a class="hidden sm:inline-flex text-on-surface-variant hover:text-primary text-label-md font-label-md px-4 py-2 transition-colors" href="auth.html">ورود</a>
+          <a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-xl text-label-md font-label-md hover:opacity-95 transition-all shadow-sm" href="courses.html">شروع یادگیری</a>
+        </div>
+        <button type="button" aria-label="منو" class="md:hidden text-on-surface p-2 rounded-lg hover:bg-surface-container cursor-pointer" id="mobile-menu-btn">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex-col p-6" id="mobile-menu">
+    <div class="flex justify-between items-center mb-8">
+      <a href="index.html" class="text-headline-md font-extrabold text-primary">آوای درون</a>
+      <button type="button" aria-label="بستن منو" class="text-primary p-2 cursor-pointer" id="close-mobile-menu">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 text-xl font-semibold">
+      <a class="text-on-surface-variant" href="index.html">خانه</a>
+      <a class="text-on-surface-variant" href="courses.html">دوره‌ها</a>
+      <a class="text-on-surface-variant" href="dashboard.html">مسیر رشد</a>
+      <a class="text-on-surface-variant" href="about.html">درباره ما</a>
+      <a class="text-primary" href="magazine.html">مجله</a>
+      <a class="text-on-surface-variant" href="contact.html">تماس با ما</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-outline-variant flex flex-col gap-3">
+      <a class="w-full py-3 text-center rounded-xl bg-primary-container text-on-primary font-medium" href="auth.html">ورود / ثبت‌نام</a>
+    </div>
+  </div>
+
+  <!-- Main Content Canvas -->
+  <main id="article-detail-root" class="max-w-4xl mx-auto px-4 md:px-6 py-8 md:py-12 w-full flex-grow">
+    <!-- Breadcrumb -->
+    <nav aria-label="مسیر راهنما" class="flex items-center gap-2 text-body-sm text-outline mb-6 overflow-x-auto whitespace-nowrap">
+      <a class="hover:text-primary transition-colors" href="index.html">خانه</a>
+      <span class="text-outline-variant">/</span>
+      <a class="hover:text-primary transition-colors" href="magazine.html">مجله</a>
+      <span class="text-outline-variant">/</span>
+      <span id="art-breadcrumb-cat" class="text-on-surface font-medium">خودشناسی</span>
+    </nav>
+
+    <!-- Article Header -->
+    <header class="mb-8">
+      <div class="flex items-center gap-3 mb-4">
+        <span id="art-category-badge" class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm font-label-sm">خودشناسی</span>
+        <span class="text-outline text-body-sm flex items-center gap-1">
+          <span class="material-symbols-outlined text-[18px]">schedule</span>
+          <span id="art-read-time">۷ دقیقه زمان مطالعه</span>
+        </span>
+      </div>
+      <h1 id="art-title" class="text-headline-lg md:text-headline-xl font-headline-xl text-on-background mb-6 leading-tight">
+        هنر زیستن در لحظه: چگونه رنج‌های ذهنی را به آگاهی تبدیل کنیم؟
+      </h1>
+
+      <!-- Author & Date Meta -->
+      <div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-surface-container-high">
+        <div class="flex items-center gap-3">
+          <img referrerpolicy="no-referrer" id="art-author-avatar" class="w-12 h-12 rounded-full object-cover" alt="نویسنده مقاله" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDizVrr9bekJmhEW4W_un7JunsgX5D9PL8SEZtC240LXAG9NGK6fY_G-OlT921E3zfjq_hhRPAScovMDYjbc3oouGXmRJWaE97aKTBZ4iEPw6e4QF89zCd0-gg_JjefFtuS_BptAK1gmiIdedmrcETJ42dzmRbbR7sHwAHo8OKQ3G4k3MZjMZro12CbEaVhg0qMRSGIdPJgrXjYYZBMP3uaRF8d0dwMg5MdcfdhCHVb" />
+          <div>
+            <div id="art-author-name" class="font-headline-sm text-on-surface">دکتر سارا ناصری</div>
+            <div id="art-author-role" class="text-body-sm text-outline">پژوهشگر حوزه ذهن‌آگاهی و روانشناسی تحلیلی</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 text-body-sm text-outline">
+          <span class="flex items-center gap-1">
+            <span class="material-symbols-outlined text-[18px]">calendar_today</span>
+            <span id="art-date">۲۵ آذر ۱۴۰۳</span>
+          </span>
+          <button type="button" id="art-bookmark-btn" class="flex items-center gap-1 text-primary hover:text-primary-container transition-colors cursor-pointer">
+            <span class="material-symbols-outlined text-[18px]">bookmark_border</span>
+            <span>ذخیره مقاله</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Featured Image -->
+    <div class="mb-10 rounded-2xl overflow-hidden shadow-sm bg-surface-container-high">
+      <img referrerpolicy="no-referrer" id="art-featured-img" class="w-full h-[360px] md:h-[460px] object-cover" alt="تصویر شاخص مقاله" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDccgK4AZsyZ-guN-w4erXQz4T8w2Y3c2RpOecbMh0aUnUC7RHglMOqOpiirzY5G_krGKysSI8ZiQYYuL2XmkroLYX6JeKQJJPew1VF7cBKQLcT6G2GXKMwtvlZ-C-KUKNFJ2P1_LXrwKxvvwLv001Z-_mVcqHG89tDp8tu1Eh194OYAEB4MfUljQbrYYhEvH8VkCUn-a8pbwRpTwUocxbkZARUZPWNIjjvKe0ReqVI" />
+    </div>
+
+    <!-- Article Body -->
+    <article id="art-body" class="prose max-w-none text-body-lg text-on-surface space-y-6">
+      <!-- Populated dynamically by assets/js/app.js -->
+    </article>
+
+    <!-- Article Footer / Engagement Section -->
+    <section class="mt-12 pt-8 border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-6">
+      <!-- Rating Component -->
+      <div class="flex items-center gap-3 bg-surface-container p-4 rounded-xl w-full md:w-auto justify-center">
+        <span class="text-body-sm font-medium">امتیاز شما به این مقاله:</span>
+        <div id="art-rating-stars" class="flex gap-1 text-tertiary-container">
+          <!-- Populated dynamically by app.js -->
+        </div>
+        <span class="text-body-sm text-outline">(۴.۸ از ۵)</span>
+      </div>
+
+      <!-- Share Actions -->
+      <div class="flex items-center gap-3">
+        <span class="text-body-sm text-outline">اشتراک‌گذاری:</span>
+        <button type="button" data-copy-link aria-label="اشتراک‌گذاری" class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-highest text-on-surface transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">share</span>
+        </button>
+        <button type="button" data-copy-link aria-label="کپی لینک" class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-highest text-on-surface transition-colors cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">link</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Author Bio Card -->
+    <div class="mt-10 p-6 bg-surface-container-low rounded-2xl flex flex-col sm:flex-row items-center gap-6">
+      <img referrerpolicy="no-referrer" id="art-bio-avatar" class="w-20 h-20 rounded-full object-cover shrink-0" alt="نویسنده" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz25TZmLtzPeZeKnzEs6xPQfJmp8O-0MuzADoEgraNOI__h-fRn9Gf2ub_mBMSWCvDoIZIdcp2xfwEa4pH_9gZ0FgdNs0F9VHpzC8V0UVZ1KVDWG---RyWH7xRwDhFpnGGDkpH87bKTsewQdOd4P8UmjqofO9O8Lrd6qqeWUu5dFK-94MqzD24DMo1tJLkOGVeMBBaPaG9x12CQbMR9D9t6KuV0dFNdeUObB2DzdIf" />
+      <div class="text-center sm:text-right">
+        <h4 id="art-bio-title" class="font-headline-sm text-on-surface mb-1">درباره نویسنده: دکتر سارا ناصری</h4>
+        <p id="art-bio-desc" class="text-body-sm text-outline mb-3"></p>
+        <a class="text-primary font-medium text-label-md hover:underline inline-flex items-center gap-1" href="magazine.html">
+          <span>مشاهده تمامی مقالات مجله</span>
+          <span class="material-symbols-outlined text-[16px]">arrow_back</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Comments Section -->
+    <section class="mt-16">
+      <h3 class="text-headline-md font-headline-md text-on-background mb-8 flex items-center gap-2">
+        <span class="material-symbols-outlined text-primary">chat_bubble_outline</span>
+        <span id="art-comments-count">نظرات کاربران (۲)</span>
+      </h3>
+
+      <!-- Comment Form -->
+      <form id="art-comment-form" class="bg-surface-container-low p-6 rounded-2xl mb-10 space-y-4">
+        <h4 class="font-headline-sm text-on-surface mb-2">دیدگاه خود را بنویسید</h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <input id="art-comment-name" class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="نام و نام خانوادگی" type="text" />
+          <input class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="ایمیل (منتشر نمی‌شود)" type="email" />
+        </div>
+        <textarea id="art-comment-text" class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="متن دیدگاه..." rows="4"></textarea>
+        <button class="bg-primary-container text-on-primary px-6 py-2.5 rounded-xl text-label-md font-label-md hover:opacity-95 transition-all cursor-pointer" type="submit">
+          ارسال دیدگاه
+        </button>
+      </form>
+
+      <!-- Comments List -->
+      <div id="art-comments-list" class="space-y-6">
+        <!-- Populated dynamically by assets/js/app.js -->
+      </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="mt-20">
+      <div class="flex justify-between items-center mb-8">
+        <h3 class="text-headline-md font-headline-md text-on-background">مقالات مرتبط</h3>
+        <a class="text-primary hover:underline text-label-md font-label-md" href="magazine.html">مشاهده همه مقالات</a>
+      </div>
+      <div id="art-related-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Populated dynamically by assets/js/app.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-high mt-20 pt-12 pb-8">
+    <div class="w-full px-4 md:px-space-xl max-w-7xl mx-auto flex flex-col gap-space-md">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-outline-variant/30">
+        <div class="space-y-2">
+          <div class="text-headline-md font-headline-md font-bold text-primary">آوای درون</div>
+          <p class="text-body-sm text-outline max-w-sm">پلتفرم تخصصی آموزش خودشناسی، ذهن‌آگاهی و مسیر رشد فردی برای زندگی آگاهانه‌تر.</p>
+        </div>
+        <div class="flex flex-wrap gap-8">
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="about.html">درباره ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="contact.html">تماس با ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="terms.html">قوانین و مقررات</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md" href="contact.html#faq">سوالات متداول</a>
+        </div>
+      </div>
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-body-sm text-outline">
+        <div>تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون</div>
+        <div class="flex items-center gap-4">
+          <a href="https://t.me/avayedaroon_support" target="_blank" rel="noopener noreferrer" class="hover:text-primary transition-colors">تلگرام</a>
+          <a href="magazine.html" class="hover:text-primary transition-colors">مجله</a>
+          <a href="courses.html" class="hover:text-primary transition-colors">دوره‌ها</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

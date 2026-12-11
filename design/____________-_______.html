@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>جزئیات دوره آموزشی - آوای درون</title>
+<!-- Tailwind CSS Configuration -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "tertiary-fixed-dim": "#edbe88",
+            "tertiary-fixed": "#ffddb8",
+            "on-error-container": "#93000a",
+            "on-tertiary-fixed-variant": "#604016",
+            "on-primary-fixed-variant": "#344c42",
+            "on-tertiary": "#ffffff",
+            "surface-container": "#f2ede2",
+            "secondary-container": "#d7e4c8",
+            "on-primary-container": "#8ca599",
+            "on-tertiary-fixed": "#2a1700",
+            "on-tertiary-container": "#c29765",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#141e0d",
+            "error": "#ba1a1a",
+            "surface-dim": "#dedacf",
+            "tertiary-container": "#4d3006",
+            "on-error": "#ffffff",
+            "surface-tint": "#4c6359",
+            "surface-variant": "#e7e2d7",
+            "primary": "#0e251d",
+            "surface-container-high": "#ede8dd",
+            "primary-fixed-dim": "#b2ccc0",
+            "primary-fixed": "#cee9db",
+            "surface-container-highest": "#e7e2d7",
+            "background": "#fef9ee",
+            "inverse-on-surface": "#f5f0e5",
+            "primary-container": "#243b32",
+            "surface-container-lowest": "#ffffff",
+            "on-surface-variant": "#424845",
+            "on-secondary": "#ffffff",
+            "outline-variant": "#c2c8c3",
+            "error-container": "#ffdad6",
+            "secondary-fixed": "#dae7cb",
+            "on-primary-fixed": "#082018",
+            "on-secondary-container": "#5a6650",
+            "surface-bright": "#fef9ee",
+            "secondary": "#56624c",
+            "surface": "#fef9ee",
+            "inverse-surface": "#323029",
+            "on-secondary-fixed-variant": "#3f4a36",
+            "on-surface": "#1d1c15",
+            "surface-container-low": "#f8f3e8",
+            "outline": "#727975",
+            "on-background": "#1d1c15",
+            "secondary-fixed-dim": "#becbb0",
+            "tertiary": "#321c00",
+            "inverse-primary": "#b2ccc0"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "2.5rem",
+            "space-sm": "1rem",
+            "space-xs": "0.5rem",
+            "margin": "2.5rem",
+            "gutter": "2rem",
+            "space-xl": "4rem",
+            "space-md": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-lg": ["Vazirmatn"],
+            "label-lg": ["Vazirmatn"],
+            "label-md": ["Vazirmatn"],
+            "label-sm": ["Vazirmatn"],
+            "body-lg": ["Vazirmatn"],
+            "body-sm": ["Vazirmatn"],
+            "headline-sm": ["Vazirmatn"],
+            "headline-xl": ["Vazirmatn"],
+            "headline-md": ["Vazirmatn"],
+            "body-md": ["Vazirmatn"]
+          },
+          "fontSize": {
+            "headline-lg": ["32px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "label-lg": ["15px", { "lineHeight": "22px", "fontWeight": "500" }],
+            "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+            "headline-xl": ["40px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md": ["24px", { "lineHeight": "34px", "fontWeight": "600" }],
+            "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    body {
+      font-family: 'Vazirmatn', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- TopAppBar Component (Strictly mapped from JSON) -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+<div class="flex items-center gap-8">
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary" href="#">آوای درون</a>
+<nav class="hidden md:flex items-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">خانه</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md" href="#">دوره‌ها</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">مسیر رشد</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">درباره ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">مجله</a>
+</nav>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden md:inline-flex text-on-surface-variant dark:text-surface-variant hover:text-primary text-label-md font-label-md transition-colors duration-200" href="#">ورود</a>
+<a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-lg text-label-md font-label-md shadow-sm hover:opacity-95 transition-all duration-200 active:scale-98" href="#register">شروع یادگیری</a>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full">
+<!-- Hero Banner Section -->
+<section class="relative bg-surface-container-high dark:bg-inverse-surface py-12 md:py-space-xl px-4 md:px-space-xl overflow-hidden">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<div class="lg:col-span-7 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<span class="bg-secondary-container text-on-secondary-container px-3.5 py-1 rounded-full text-label-sm font-label-sm">ذهن‌آگاهی و آرامش درون</span>
+<span class="text-on-surface-variant text-label-sm font-label-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+              مدت دوره: ۲۴ ساعت
+            </span>
+</div>
+<h1 class="text-headline-lg md:text-headline-xl font-headline-xl text-primary dark:text-inverse-primary">
+            هنر حضور در لحظه: دوره جامع هوش هیجانی و رهایی از استرس
+          </h1>
+<p class="text-body-md md:text-body-lg text-on-surface-variant dark:text-surface-variant">
+            سفر به اعماق درون برای شناخت الگوهای ذهنی، تسلط بر هیجانات پیچیده و دستیابی به آرامشی پایدار در دنیای پرمشغله امروز. با رویکردی تلفیقی از حکمت کهن و روان‌شناسی مدرن.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<div class="flex items-center gap-2">
+<img class="w-12 h-12 rounded-full object-cover border-2 border-primary-container" data-alt="Portrait of a serene mindfulness instructor with gentle expression, wearing neutral earthy linen clothing, soft natural lighting against an organic cream wall background, high-end editorial photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFiXn0mfKUAyLmNJBcUuJPA9ha7u0YLCchI_UtNQNb4iGvDyE3iCOIEiGHY7w_WHeU00aTpvjw8J7ziPRouchGLzjB3JBAI_8exBNlvEw_J7YwofVvUsIsjUfrWtWx0IJ8xVQOyhXmzvNxTd0rK95d0z1kw1r_uloWFxq5-TiT-WEidrWkMNW2RzdX5XzKSv__XZH56lD1SnXJ73WilaM_9R3vGzwMJrWsMudeIYE0"/>
+<div>
+<div class="text-label-lg font-label-lg text-on-surface">استاد دکتر سارا فرهادی</div>
+<div class="text-label-sm text-on-surface-variant">پژوهشگر ارشد ذهن‌آگاهی</div>
+</div>
+</div>
+<div class="h-8 w-[1px] bg-outline-variant hidden sm:block"></div>
+<div class="flex items-center gap-1 text-tertiary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-lg font-label-lg text-on-surface">۴.۹</span>
+<span class="text-label-sm text-on-surface-variant">(۱۲۸ دیدگاه)</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-5">
+<div class="bg-surface-container-lowest p-3 rounded-xl shadow-lg border border-surface-variant/40 relative">
+<div class="relative rounded-lg overflow-hidden aspect-video">
+<img class="w-full h-full object-cover" data-alt="A tranquil and minimalist study space filled with warm morning sunlight streaming through sheer linen curtains, featuring a cozy reading nook, polished wooden desk, and a ceramic cup of herbal tea, set against an understated warm cream and olive palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQi0QGmqlsmkfA9LUwNPyYyRACoMX29iSvVuNOhDsPYdr9soOADZ7Kz8nPTzPxN1SjsV-7qvQslOnwyHpbkK1jE8B4FFM0U-xWDejDUiogGOQhf9TaAaSEJe96CSuLJ3wJLHWcohYnfc43i7mM_Ie0zqf4hh2FVH2D2w5MX_4mAIfhV_-xO7zQ58aJwDltumUcUmSqoe5Z9J5SDPig_LGKJLBEGVD2x8OJLtH06IY9"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<button class="w-16 h-16 rounded-full bg-surface text-primary flex items-center justify-center shadow-lg hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="p-6 flex flex-col gap-4">
+<div class="flex justify-between items-center">
+<span class="text-label-md text-on-surface-variant">سرمایه‌گذاری روی رشد شخصی</span>
+<span class="text-headline-md font-headline-md text-primary">۳,۸50,000 تومان</span>
+</div>
+<a class="w-full bg-primary-container text-on-primary py-3.5 rounded-lg text-center text-label-lg font-label-lg shadow-sm hover:opacity-95 transition-all duration-200" href="#register">
+                ثبت‌نام در دوره
+              </a>
+<div class="text-center text-label-sm text-on-surface-variant">
+                گارانتی بازگشت وجه تا ۷ روز در صورت عدم رضایت
+              </div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Main Content & Details Grid -->
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl py-space-lg grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Left Column: Detailed Info (Syllabus, Instructor, Outcomes, Reviews) -->
+<div class="lg:col-span-8 flex flex-col gap-space-lg">
+<!-- Outcomes Section -->
+<div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30">
+<h2 class="text-headline-md font-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">verified</span>
+            دستاوردهای این دوره
+          </h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex items-start gap-3 p-4 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span class="text-body-sm text-on-surface">تسلط کامل بر تکنیک‌های کاهش استرس و تنظیم هیجانی در موقعیت‌های بحرانی</span>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span class="text-body-sm text-on-surface">شناخت دقیق الگوهای تکرارشونده ذهنی و رهایی از تله‌های روانی</span>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span class="text-body-sm text-on-surface">ساخت عادت‌های روزانه پایدار برای افزایش تمرکز و عمق توجه</span>
+</div>
+<div class="flex items-start gap-3 p-4 rounded-lg bg-surface-container-low">
+<span class="material-symbols-outlined text-primary mt-0.5">check_circle</span>
+<span class="text-body-sm text-on-surface">دستیابی به صلح درونی و شفقت به خود در مواجهه با چالش‌های زندگی</span>
+</div>
+</div>
+</div>
+<!-- Reflection Quote Breakout -->
+<div class="bg-surface-container-high p-8 rounded-xl border-r-4 border-primary relative">
+<span class="material-symbols-outlined text-4xl text-primary-container/40 absolute top-4 left-6">format_quote</span>
+<p class="text-body-lg italic text-primary font-medium mb-3">
+            "تا زمانی که ناخودآگاه خود را به خودآگاه تبدیل نکنید، او زندگی شما را هدایت خواهد کرد و شما آن را سرنوشت خواهید نامید."
+          </p>
+<span class="text-label-md text-on-surface-variant">— کارل یونگ</span>
+</div>
+<!-- Syllabus Section -->
+<div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30">
+<h2 class="text-headline-md font-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">menu_book</span>
+            سرفصل‌های آموزشی دوره
+          </h2>
+<div class="flex flex-col gap-3">
+<details class="group bg-surface-container-low rounded-lg p-4 border border-surface-variant/20 open:bg-surface-container">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-on-surface">
+<span class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-label-sm">۰۱</span>
+                  فصل اول: بیداری درون و شناخت نقشه‌راه ذهنی
+                </span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant/30 text-body-sm text-on-surface-variant flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">play_circle</span> درس اول: مقدمه‌ای بر هوش هیجانی و فلسفه حضور</span>
+<span class="text-label-sm text-on-surface-variant">۴۵ دقیقه</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">play_circle</span> درس دوم: شناسایی خودِ ناواعی و موانع درونی</span>
+<span class="text-label-sm text-on-surface-variant">۶۰ دقیقه</span>
+</div>
+</div>
+</details>
+<details class="group bg-surface-container-low rounded-lg p-4 border border-surface-variant/20 open:bg-surface-container">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-on-surface">
+<span class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-label-sm">۰۲</span>
+                  فصل دوم: مدیریت طوفان‌های هیجانی و استرس
+                </span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant/30 text-body-sm text-on-surface-variant flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">play_circle</span> درس اول: تکنیک تنفس آگاهانه برای آرامش فوری</span>
+<span class="text-label-sm text-on-surface-variant">۳۵ دقیقه</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">play_circle</span> درس دوم: پذیرش هیجانات سرکوب‌شده</span>
+<span class="text-label-sm text-on-surface-variant">۵۰ دقیقه</span>
+</div>
+</div>
+</details>
+<details class="group bg-surface-container-low rounded-lg p-4 border border-surface-variant/20 open:bg-surface-container">
+<summary class="flex justify-between items-center cursor-pointer font-label-lg text-on-surface">
+<span class="flex items-center gap-3">
+<span class="w-8 h-8 rounded-full bg-primary-container text-on-primary flex items-center justify-center text-label-sm">۰۳</span>
+                  فصل سوم: ساخت عادت‌های معنادار و پایدار
+                </span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform">expand_more</span>
+</summary>
+<div class="mt-4 pt-4 border-t border-outline-variant/30 text-body-sm text-on-surface-variant flex flex-col gap-2">
+<div class="flex items-center justify-between">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">play_circle</span> درس اول: طراحی سیستم‌های فردی رشد</span>
+<span class="text-label-sm text-on-surface-variant">۵5 دقیقه</span>
+</div>
+</div>
+</details>
+</div>
+</div>
+<!-- Instructor Section -->
+<div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30 flex flex-col md:flex-row gap-6 items-center">
+<img class="w-32 h-32 rounded-full object-cover border-4 border-surface-container" data-alt="Detailed professional portrait of Dr. Sara Farhadi in a calm, sunlit office with minimalist wooden shelves and lush indoor plants, wearing dignified modest attire, captured in soft warm light." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBRLoQSS1naRfyGA8hEK6AgnV1UelOcRKKUQReV_jC_w1Me7lK5Tl46Bd1XASDWZuwAmwxUzUIk38ZyDbOickTckRj9sYZaty6R64fUVVTMdImtJhpk_8JopOBfkG7hy1OBtlOU7VZ9cdkY__OMqYODjy1Q7R6htXbJCbHz3K9jHey-du1QrmoyDe48TrPL3arRh_gmTq2cLcY-xQ6kfZ5s0KVZrcg46f7htJzvoAxi"/>
+<div class="flex flex-col gap-3">
+<h3 class="text-headline-md font-headline-md text-primary">درباره استاد: دکتر سارا فرهادی</h3>
+<p class="text-body-sm text-on-surface-variant">
+              دکتر سارا فرهادی، دکتری روان‌شناسی بالینی و پژوهشگر حوزه ذهن‌آگاهی و توسعه فردی. ایشان بیش از ۱۰ سال سابقه برگزاری کارگاه‌های تحول درون و خودشناسی را داشته و نویسنده چندین مقاله معتبر در زمینه کاهش استرس مبتنی بر ذهن‌آگاهی (MBSR) هستند.
+            </p>
+</div>
+</div>
+<!-- Reviews Section -->
+<div class="bg-surface-container-lowest p-6 md:p-8 rounded-xl shadow-sm border border-surface-variant/30">
+<h2 class="text-headline-md font-headline-md text-primary mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary-container">forum</span>
+            نظرات دانشجویان دوره
+          </h2>
+<div class="flex flex-col gap-4">
+<div class="p-5 rounded-lg bg-surface-container-low flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold">م</div>
+<div>
+<div class="text-label-lg font-label-lg text-on-surface">مینا رضایی</div>
+<div class="text-label-sm text-on-surface-variant">دانشجوی دوره</div>
+</div>
+</div>
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-body-sm text-on-surface-variant">
+                این دوره نگاه من رو به زندگی و چالش‌ها کاملاً تغییر داد. بیان آرام و عمیق دکتر فرهادی آدم رو مجذوب خود می‌کنه. پیشنهاد می‌کنم حتماً تجربه کنید.
+              </p>
+</div>
+<div class="p-5 rounded-lg bg-surface-container-low flex flex-col gap-3">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold">ع</div>
+<div>
+<div class="text-label-lg font-label-lg text-on-surface">علی موسوی</div>
+<div class="text-label-sm text-on-surface-variant">دانشجوی دوره</div>
+</div>
+</div>
+<div class="flex text-tertiary-container">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="text-body-sm text-on-surface-variant">
+                تمرین‌های عملی این دوره واقعاً کاربردی هستند و برخلاف دوره‌های دیگه، شعارگونه نیستند. از تیم آوای درون کمال تشکر را دارم.
+              </p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Sticky Pricing & Registration Card -->
+<div class="lg:col-span-4">
+<div class="sticky top-24 bg-surface-container-lowest p-6 rounded-xl shadow-lg border border-primary/10 flex flex-col gap-6" id="register">
+<div class="flex justify-between items-center pb-4 border-b border-surface-variant/40">
+<span class="text-label-lg text-on-surface-variant">قیمت اصلی دوره</span>
+<span class="text-headline-md font-headline-md text-primary line-through text-outline">۴,۵۰۰,۰۰۰ تومان</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="text-label-lg font-bold text-on-surface">با تخفیف ویژه</span>
+<span class="text-headline-lg font-headline-lg text-primary">۳,۸۵۰,۰۰۰ تومان</span>
+</div>
+<div class="flex flex-col gap-3 pt-2">
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">check</span>
+              دسترسی مادام‌العمر به ویدیوها
+            </div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">check</span>
+              فایل‌های صوتی قابل دانلود
+            </div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">check</span>
+              گواهی پایان دوره معتبر
+            </div>
+<div class="flex items-center gap-2 text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-primary">check</span>
+              پشتیبانی اختصاصی و پرسش و پاسخ
+            </div>
+</div>
+<button class="w-full bg-primary-container text-on-primary py-4 rounded-xl text-center text-label-lg font-label-lg shadow-md hover:opacity-95 transition-all duration-200 active:scale-98 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">school</span>
+            ثبت‌نام و شروع یادگیری
+          </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer Component (Strictly mapped from JSON) -->
+<footer class="bg-surface-container-high dark:bg-inverse-surface mt-space-xl">
+<div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">آوای درون</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">درباره ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">تماس با ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">قوانین و مقررات</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">سوالات متداول</a>
+</div>
+</div>
+<div class="pt-6 border-t border-outline-variant/30 text-center text-body-sm text-on-surface-variant dark:text-surface-variant">
+        تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون
+      </div>
+</div>
+</footer>
+</body></html>

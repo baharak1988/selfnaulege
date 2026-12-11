@@ -1,0 +1,6 @@
+{
+  "name": "آوای درون | پلتفرم آموزش خودشناسی و رشد فردی",
+  "description": "پلتفرم تخصصی آموزش خودشناسی، ذهن‌آگاهی و مسیر رشد فردی با دوره‌های جامع، مجله تخصصی و داشبورد پیگیری پیشرفت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

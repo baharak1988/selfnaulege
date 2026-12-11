@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ارتباط با ما - آوای درون</title>
+  <meta name="description" content="راه‌های ارتباطی، پشتیبانی دوره‌ها، ثبت سفارش تلگرامی، نشانی دفتر مرکزی و سوالات متداول آوای درون." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-on-primary-fixed min-h-screen flex flex-col">
+
+  <!-- TopAppBar -->
+  <header class="sticky top-0 z-50 glass-surface border-b border-outline-variant/15 shadow-sm">
+    <div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+      <a href="index.html" class="text-headline-md font-headline-md font-extrabold text-primary flex items-center gap-2.5 shrink-0">
+        <span class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold shadow-sm">آ</span>
+        <span>آوای درون</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-space-lg">
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="index.html">خانه</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="courses.html">دوره‌ها</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="dashboard.html">مسیر رشد</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="about.html">درباره ما</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="magazine.html">مجله</a>
+        <a class="text-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md whitespace-nowrap" href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div id="header-auth-area" class="flex items-center gap-space-sm">
+          <a href="auth.html" class="hidden md:inline-flex items-center justify-center px-4 py-2 rounded-lg text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors">ورود</a>
+          <a href="courses.html" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-primary text-on-primary text-label-lg font-label-lg hover:bg-primary-container transition-all duration-200 shadow-sm">شروع یادگیری</a>
+        </div>
+        <button type="button" aria-label="منوی موبایل" class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container transition-colors cursor-pointer" id="mobile-menu-btn">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex-col p-6" id="mobile-menu">
+    <div class="flex justify-between items-center mb-8">
+      <a href="index.html" class="text-headline-md font-extrabold text-primary">آوای درون</a>
+      <button type="button" aria-label="بستن منو" class="text-primary p-2 cursor-pointer" id="close-mobile-menu">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 text-xl font-semibold">
+      <a class="text-on-surface-variant" href="index.html">خانه</a>
+      <a class="text-on-surface-variant" href="courses.html">دوره‌ها</a>
+      <a class="text-on-surface-variant" href="dashboard.html">مسیر رشد</a>
+      <a class="text-on-surface-variant" href="about.html">درباره ما</a>
+      <a class="text-on-surface-variant" href="magazine.html">مجله</a>
+      <a class="text-primary" href="contact.html">تماس با ما</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-outline-variant flex flex-col gap-3">
+      <a class="w-full py-3 text-center rounded-xl bg-primary-container text-on-primary font-medium" href="auth.html">ورود / ثبت‌نام</a>
+    </div>
+  </div>
+
+  <!-- Main Content Canvas -->
+  <main class="w-full flex-grow">
+    <!-- Hero Section -->
+    <section class="relative px-4 md:px-space-xl py-space-xl max-w-7xl mx-auto flex flex-col items-center text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-high text-primary mb-space-sm text-label-md">
+        <span class="material-symbols-outlined" style="font-size: 18px;">support_agent</span>
+        <span>پشتیبانی و ارتباط با اساتید</span>
+      </div>
+      <h1 class="text-headline-xl text-primary mb-space-sm max-w-3xl">ما همیشه آماده شنیدن صدای درون شما هستیم</h1>
+      <p class="text-body-lg text-on-surface-variant max-w-2xl mb-space-lg">
+        سوالی درباره دوره‌ها، مسیرهای رشد فردی یا مشاوره دارید؟ تیم آوای درون با افتخار در کنار شماست تا پاسخگوی دغدغه‌های ذهنی و مسیر تحول شما باشد.
+      </p>
+      <a href="https://t.me/avayedaroon_support" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-container text-on-primary text-label-lg hover:bg-primary transition-all shadow-sm">
+        <span class="material-symbols-outlined text-lg">send</span>
+        <span>پشتیبانی فوری و ثبت سفارش در تلگرام</span>
+      </a>
+    </section>
+
+    <!-- Direct Contact Cards Grid -->
+    <section class="px-4 md:px-space-xl pb-space-xl max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-space-md">
+        <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant flex flex-col items-start gap-space-xs hover:shadow-md transition-all duration-300 card-hover">
+          <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-2">
+            <span class="material-symbols-outlined">call</span>
+          </div>
+          <h3 class="text-headline-sm font-headline-sm text-primary">تلفن تماس</h3>
+          <p class="text-body-sm text-on-surface-variant">شنبه تا چهارشنبه، ۹ الی ۱۷</p>
+          <span class="text-label-lg font-label-lg text-primary mt-auto pt-2 tabular-nums" dir="ltr">۰۲۱-۸۸۷۷۶۶۵۵</span>
+        </div>
+
+        <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant flex flex-col items-start gap-space-xs hover:shadow-md transition-all duration-300 card-hover">
+          <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-2">
+            <span class="material-symbols-outlined">mail</span>
+          </div>
+          <h3 class="text-headline-sm font-headline-sm text-primary">پست الکترونیک</h3>
+          <p class="text-body-sm text-on-surface-variant">پاسخگویی در کمتر از ۲۴ ساعت</p>
+          <span class="text-label-lg font-label-lg text-primary mt-auto pt-2">support@avayedaroon.ir</span>
+        </div>
+
+        <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant flex flex-col items-start gap-space-xs hover:shadow-md transition-all duration-300 card-hover">
+          <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-2">
+            <span class="material-symbols-outlined">location_on</span>
+          </div>
+          <h3 class="text-headline-sm font-headline-sm text-primary">دفتر مرکزی</h3>
+          <p class="text-body-sm text-on-surface-variant">تهران، خیابان ولیعصر، پلاک ۱۲</p>
+          <span class="text-label-md font-label-md text-primary mt-auto pt-2">مراجعه با هماهنگی قبلی</span>
+        </div>
+
+        <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant flex flex-col items-start gap-space-xs hover:shadow-md transition-all duration-300 card-hover">
+          <div class="w-12 h-12 rounded-lg bg-surface-container flex items-center justify-center text-primary mb-2">
+            <span class="material-symbols-outlined">schedule</span>
+          </div>
+          <h3 class="text-headline-sm font-headline-sm text-primary">ساعات کاری</h3>
+          <p class="text-body-sm text-on-surface-variant">روزهای اداری هفته</p>
+          <span class="text-label-lg font-label-lg text-primary mt-auto pt-2 tabular-nums">۰۸:۳۰ الی ۱۸:۰۰</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="bg-surface-container-low py-space-xl px-4 md:px-space-xl reveal-up">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start">
+        <!-- Form Container -->
+        <div class="lg:col-span-7 bg-surface-container-lowest p-space-lg md:p-space-xl rounded-xl shadow-sm border border-surface-variant">
+          <div class="mb-space-md">
+            <h2 class="text-headline-md text-primary mb-2">ارسال پیام مستقیم</h2>
+            <p class="text-body-sm text-on-surface-variant">فرم زیر را تکمیل کنید تا کارشناسان ما در سریع‌ترین زمان ممکن با شما تماس بگیرند.</p>
+          </div>
+          <form class="contact-message-form space-y-space-md">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+              <div>
+                <label class="block text-label-md font-label-md text-on-surface mb-2">نام و نام خانوادگی</label>
+                <input required class="w-full bg-surface-container-low border border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" placeholder="مثال: سارا احمدی" type="text" />
+              </div>
+              <div>
+                <label class="block text-label-md font-label-md text-on-surface mb-2">شماره تماس یا ایمیل</label>
+                <input required class="w-full bg-surface-container-low border border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors" placeholder="۰۹۱۲۳۴۵۶۷۸۹ یا ایمیل شما" type="text" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-label-md font-label-md text-on-surface mb-2">موضوع پیام</label>
+              <select class="w-full bg-surface-container-low border border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors">
+                <option>پشتیبانی دوره‌ها و خرید</option>
+                <option>مشاوره در انتخاب مسیر رشد</option>
+                <option>همکاری با آوای درون</option>
+                <option>سایر موضوعات</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-label-md font-label-md text-on-surface mb-2">متن پیام</label>
+              <textarea required rows="4" class="w-full bg-surface-container-low border border-outline-variant rounded-xl px-4 py-3 text-on-surface focus:outline-none focus:border-primary transition-colors resize-none h-32" placeholder="پیام خود را اینجا بنویسید..."></textarea>
+            </div>
+            <button class="w-full py-3.5 bg-primary text-on-primary rounded-xl font-label-lg hover:bg-primary-container transition-all duration-200 shadow-sm flex items-center justify-center gap-2 cursor-pointer" type="submit">
+              <span>ارسال پیام</span>
+              <span class="material-symbols-outlined" style="font-size: 18px;">send</span>
+            </button>
+          </form>
+        </div>
+
+        <!-- Map & Location Info -->
+        <div class="lg:col-span-5 flex flex-col gap-space-md">
+          <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant overflow-hidden">
+            <div class="h-80 w-full rounded-lg relative overflow-hidden bg-surface-container flex items-center justify-center">
+              <img referrerpolicy="no-referrer" class="w-full h-full object-cover opacity-90" alt="نقشه دفتر مرکزی آوای درون در تهران" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQ0G4lhc6ma0mwENbMTOiKMzoahH-AtIDRfL5IDaqLFapm2cNhonXIZyfAVbLWHeU7Ejv7keVpfoGBEYFilLRUB4Hf_n1JNexLKpqNM1qQWkvh3UhElaUsKiK-3bQkcYlsxKS0UWwEnaJvVqtIOCtXFXvwKE1NGQFlXDY2vKGNCUtAr-o3a3TFjGshvz-jTtQrtdw9A2g0q8bwG7SJX4SnDC5qraOxnIl9Pzb5GHZx" />
+              <div class="absolute inset-0 bg-primary/10 flex items-center justify-center pointer-events-none">
+                <div class="bg-surface px-4 py-2 rounded-full shadow-md text-primary flex items-center gap-2 text-label-md font-label-md border border-primary/20">
+                  <span class="material-symbols-outlined text-error">place</span>
+                  <span>دفتر مرکزی آوای درون (تهران)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm border border-surface-variant">
+            <h3 class="text-headline-sm font-headline-sm text-primary mb-2">دسترسی با مترو</h3>
+            <p class="text-body-sm text-on-surface-variant">
+              نزدیک‌ترین ایستگاه مترو به دفتر مرکزی، ایستگاه ولیعصر (عج) است. پس از خروج از ایستگاه، به سمت شمال حرکت کرده تا به پلاک ۱۲ برسید.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="px-4 md:px-space-xl py-space-xl max-w-5xl mx-auto reveal-up">
+      <div class="text-center mb-space-lg">
+        <h2 class="text-headline-lg text-primary mb-2">سوالات متداول ارتباطی</h2>
+        <p class="text-body-md text-on-surface-variant">پاسخ پرسش‌هایی که پیش از تماس معمولاً مطرح می‌شود</p>
+      </div>
+      <div class="space-y-space-sm">
+        <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden">
+          <button type="button" data-faq-toggle="faq-1" class="w-full px-space-md py-4 text-right flex justify-between items-center text-headline-sm text-primary hover:bg-surface-container-low transition-colors cursor-pointer">
+            <span>چگونه می‌توانم درخواست مشاوره اختصاصی ثبت کنم؟</span>
+            <span class="material-symbols-outlined faq-chevron transition-transform duration-200" style="transform: rotate(180deg);">expand_more</span>
+          </button>
+          <div id="faq-1" class="px-space-md pb-4 text-body-sm text-on-surface-variant border-t border-surface-variant pt-3">
+            شما می‌توانید از طریق داشبورد کاربری یا گفت‌وگوی مستقیم تلگرام و شماره‌های اعلام‌شده، وقت مشاوره با اساتید مجموعه را رزرو نمایید.
+          </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden">
+          <button type="button" data-faq-toggle="faq-2" class="w-full px-space-md py-4 text-right flex justify-between items-center text-headline-sm text-primary hover:bg-surface-container-low transition-colors cursor-pointer">
+            <span>زمان پاسخگویی به پیام‌های ارسالی چقدر است؟</span>
+            <span class="material-symbols-outlined faq-chevron transition-transform duration-200">expand_more</span>
+          </button>
+          <div id="faq-2" class="hidden px-space-md pb-4 text-body-sm text-on-surface-variant border-t border-surface-variant pt-3">
+            پیام‌هایی که از طریق فرم تماس یا ایمیل ارسال می‌شوند، حداکثر ظرف مدت ۲۴ ساعت کاری توسط همکاران پشتیبانی بررسی و پاسخ داده خواهند شد.
+          </div>
+        </div>
+
+        <div class="bg-surface-container-lowest rounded-xl border border-surface-variant overflow-hidden">
+          <button type="button" data-faq-toggle="faq-3" class="w-full px-space-md py-4 text-right flex justify-between items-center text-headline-sm text-primary hover:bg-surface-container-low transition-colors cursor-pointer">
+            <span>آیا امکان حضور فیزیکی در دوره‌ها وجود دارد؟</span>
+            <span class="material-symbols-outlined faq-chevron transition-transform duration-200">expand_more</span>
+          </button>
+          <div id="faq-3" class="hidden px-space-md pb-4 text-body-sm text-on-surface-variant border-t border-surface-variant pt-3">
+            بخش عمده‌ای از دوره‌های آوای درون به صورت آنلاین برگزار می‌شود، اما کارگاه‌های تخصصی فصلی با اطلاع‌رسانی قبلی در محل دفتر مرکزی دایر می‌گردند.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-high mt-space-xl">
+    <div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col gap-space-md">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-space-md">
+        <div class="text-headline-md font-headline-md font-bold text-primary">آوای درون</div>
+        <div class="flex flex-wrap justify-center gap-space-md">
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-body-sm" href="about.html">درباره ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-body-sm" href="contact.html">تماس با ما</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-body-sm" href="terms.html">قوانین و مقررات</a>
+          <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-body-sm" href="contact.html#faq">سوالات متداول</a>
+        </div>
+      </div>
+      <div class="border-t border-outline-variant/30 pt-space-sm text-center text-body-sm text-on-surface-variant">
+        تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

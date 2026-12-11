@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>آوای درون - آرشیو دوره‌ها</title>
+  <meta name="description" content="آرشیو دوره‌های تخصصی رشد فردی، خودشناسی، ذهن‌آگاهی و آرامش درون." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-background text-on-background font-body-md antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col">
+
+  <!-- TopAppBar -->
+  <header class="sticky top-0 z-50 glass-surface border-b border-outline-variant/15 shadow-sm transition-all duration-300">
+    <div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+      <div class="flex items-center gap-space-md">
+        <a class="text-headline-md font-headline-md font-extrabold text-primary flex items-center gap-2.5 shrink-0" href="index.html">
+          <span class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold shadow-sm">آ</span>
+          <span>آوای درون</span>
+        </a>
+        <nav class="hidden md:flex items-center gap-space-md">
+          <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap" href="index.html">خانه</a>
+          <a class="text-label-md font-label-md text-primary font-bold border-b-2 border-primary pb-1 whitespace-nowrap" href="courses.html">دوره‌ها</a>
+          <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap" href="dashboard.html">مسیر رشد</a>
+          <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap" href="about.html">درباره ما</a>
+          <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap" href="magazine.html">مجله</a>
+          <a class="text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200 whitespace-nowrap" href="contact.html">تماس با ما</a>
+        </nav>
+      </div>
+      <div class="flex items-center gap-3">
+        <div id="header-auth-area" class="flex items-center gap-space-sm">
+          <a class="hidden md:inline-flex items-center justify-center px-4 py-2 text-label-md font-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="auth.html">ورود</a>
+          <a class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-primary-container text-on-primary text-label-md font-label-md hover:opacity-95 transition-all shadow-sm" href="courses.html">شروع یادگیری</a>
+        </div>
+        <button type="button" aria-label="منوی موبایل" class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container transition-colors cursor-pointer" id="mobile-menu-btn">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex-col p-6" id="mobile-menu">
+    <div class="flex justify-between items-center mb-8">
+      <a href="index.html" class="text-headline-md font-extrabold text-primary">آوای درون</a>
+      <button type="button" aria-label="بستن منو" class="text-primary p-2 cursor-pointer" id="close-mobile-menu">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 text-xl font-semibold">
+      <a class="text-on-surface-variant" href="index.html">خانه</a>
+      <a class="text-primary" href="courses.html">دوره‌ها</a>
+      <a class="text-on-surface-variant" href="dashboard.html">مسیر رشد</a>
+      <a class="text-on-surface-variant" href="about.html">درباره ما</a>
+      <a class="text-on-surface-variant" href="magazine.html">مجله</a>
+      <a class="text-on-surface-variant" href="contact.html">تماس با ما</a>
+    </div>
+    <div class="mt-auto pt-6 border-t border-outline-variant flex flex-col gap-3">
+      <a class="w-full py-3 text-center rounded-xl bg-primary-container text-on-primary font-medium" href="auth.html">ورود / ثبت‌نام</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto px-4 md:px-space-xl py-space-lg w-full flex-grow">
+    <!-- Hero Section -->
+    <div class="text-center max-w-3xl mx-auto mb-space-lg">
+      <h1 class="text-headline-xl font-headline-xl text-primary mb-4">آرشیو دوره‌های تخصصی رشد و خودشناسی</h1>
+      <p class="text-body-lg text-on-surface-variant">مسیری هموار برای تحول درون، بازشناسی باورها و رسیدن به آرامش و موفقیت پایدار با اساتید برجسته.</p>
+    </div>
+
+    <!-- Search & Filter Bar -->
+    <div class="bg-surface-container-high p-4 md:p-space-md rounded-xl mb-space-lg shadow-sm">
+      <div class="flex flex-col md:flex-row gap-4 items-center justify-between">
+        <div class="relative w-full md:w-96">
+          <span class="absolute right-4 top-1/2 -translate-y-1/2 text-on-surface-variant material-symbols-outlined">search</span>
+          <input id="course-search-input" class="w-full pr-12 pl-4 py-3 bg-surface rounded-xl border border-outline-variant/40 text-on-surface text-body-sm focus:outline-none focus:border-primary transition-colors" placeholder="جستجو در دوره‌ها، مدرسان..." type="text" />
+        </div>
+        <div id="course-category-filters" class="flex flex-wrap gap-2 w-full md:w-auto justify-start md:justify-end">
+          <button type="button" data-category="همه موضوعات" class="px-4 py-2 rounded-xl bg-primary-container text-on-primary text-label-md font-label-md transition-all shadow-sm whitespace-nowrap shrink-0 cursor-pointer">همه موضوعات</button>
+          <button type="button" data-category="خودشناسی" class="px-4 py-2 rounded-xl bg-surface hover:bg-surface-container text-on-surface-variant text-label-md font-label-md transition-all border border-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer">خودشناسی</button>
+          <button type="button" data-category="باورها" class="px-4 py-2 rounded-xl bg-surface hover:bg-surface-container text-on-surface-variant text-label-md font-label-md transition-all border border-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer">باورها</button>
+          <button type="button" data-category="تمرکز" class="px-4 py-2 rounded-xl bg-surface hover:bg-surface-container text-on-surface-variant text-label-md font-label-md transition-all border border-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer">تمرکز</button>
+          <button type="button" data-category="موفقیت" class="px-4 py-2 rounded-xl bg-surface hover:bg-surface-container text-on-surface-variant text-label-md font-label-md transition-all border border-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer">موفقیت</button>
+          <button type="button" data-category="ذهن‌آگاهی" class="px-4 py-2 rounded-xl bg-surface hover:bg-surface-container text-on-surface-variant text-label-md font-label-md transition-all border border-outline-variant/30 whitespace-nowrap shrink-0 cursor-pointer">ذهن‌آگاهی</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Courses Grid -->
+    <div id="courses-archive-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-space-md">
+      <!-- Populated dynamically by assets/js/app.js -->
+    </div>
+
+    <!-- Pagination -->
+    <div id="courses-pagination" class="flex justify-center items-center gap-2 mt-space-lg">
+      <!-- Populated dynamically by assets/js/app.js -->
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-high mt-space-xl">
+    <div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col gap-space-md">
+      <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-outline-variant/20">
+        <div>
+          <h2 class="text-headline-md font-headline-md font-bold text-primary mb-2">آوای درون</h2>
+          <p class="text-body-sm text-on-surface-variant max-w-sm">پلتفرمی برای تعالی فردی، خودشناسی و خلق زندگی آگاهانه در بستری از آرامش و خرد.</p>
+        </div>
+        <div class="flex flex-wrap gap-6">
+          <a class="text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="about.html">درباره ما</a>
+          <a class="text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="contact.html">تماس با ما</a>
+          <a class="text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="terms.html">قوانین و مقررات</a>
+          <a class="text-label-md text-on-surface-variant hover:text-primary transition-colors duration-200" href="contact.html#faq">سوالات متداول</a>
+        </div>
+      </div>
+      <div class="flex flex-col md:flex-row justify-between items-center gap-4 text-body-sm text-on-surface-variant">
+        <p>تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون</p>
+        <div class="flex gap-4">
+          <a class="w-9 h-9 rounded-full bg-surface flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="magazine.html" aria-label="مجله">
+            <span class="material-symbols-outlined text-sm">share</span>
+          </a>
+          <a class="w-9 h-9 rounded-full bg-surface flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="courses.html" aria-label="دوره‌ها">
+            <span class="material-symbols-outlined text-sm">public</span>
+          </a>
+          <a class="w-9 h-9 rounded-full bg-surface flex items-center justify-center text-primary hover:bg-primary hover:text-on-primary transition-colors" href="contact.html" aria-label="تماس با ما">
+            <span class="material-symbols-outlined text-sm">mail</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

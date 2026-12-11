@@ -1,0 +1,317 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+
+:root {
+  --bg-cream: #fef9ee;
+  --surface-low: #f8f3e8;
+  --surface-mid: #f2ede2;
+  --surface-high: #ede8dd;
+  --primary-olive: #0e251d;
+  --primary-container: #243b32;
+  --ink-main: #1d1c15;
+  --ink-muted: #424845;
+}
+
+html {
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Vazirmatn', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-cream);
+  color: var(--ink-main);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+}
+
+.material-symbols-filled {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  user-select: none;
+  line-height: 1;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Glassmorphism & Tactile Transitions */
+.glass-surface {
+  background: rgba(254, 249, 238, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.glass-pill {
+  background: rgba(254, 249, 238, 0.88);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.dark .glass-surface {
+  background: rgba(50, 48, 41, 0.9);
+}
+
+.card-hover {
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 260ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+}
+
+/* Scroll reveal */
+.reveal-up {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-up {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .card-hover:hover {
+    transform: none;
+  }
+}
+
+/* Toast animations */
+@keyframes toastSlideIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 16px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+.toast-animate {
+  animation: toastSlideIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Image fallback container */
+.img-fallback-box {
+  background: linear-gradient(135deg, #ede8dd 0%, #d7e4c8 50%, #cee9db 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #0e251d;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* Edge-to-Edge Level 3D Scroll-Scrubbed Hero Stage */
+.hero-3d-scene {
+  perspective: 1400px;
+  perspective-origin: 50% 50%;
+}
+
+.hero-3d-stage {
+  transform: none;
+}
+
+.hero-blend-group {
+  isolation: isolate;
+  transform-style: flat;
+  will-change: transform;
+  transform: translate3d(0, 0, 0) scale(1);
+  transform-origin: center center;
+  backface-visibility: hidden;
+}
+
+.hero-canvas-layer,
+.hero-video-layer {
+  filter: brightness(1.08) contrast(1.03) saturate(1.12);
+}
+
+.hero-palette-olive {
+  background-color: #19362b;
+  mix-blend-mode: lighten;
+}
+
+.hero-palette-cream {
+  background-color: #fef9ee;
+  mix-blend-mode: multiply;
+}
+
+.hero-3d-foreground {
+  will-change: transform;
+  transform: perspective(1400px) translate3d(0, 0, 32px);
+}
+
+.hero-3d-shine {
+  background: radial-gradient(
+    680px circle at 28% 36%,
+    rgba(255, 255, 255, 0.25),
+    rgba(254, 249, 238, 0.05) 45%,
+    transparent 70%
+  );
+  mix-blend-mode: soft-light;
+  will-change: opacity, transform;
+}
+
+@keyframes heroCueFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(5px);
+  }
+}
+
+.hero-cue-arrow {
+  animation: heroCueFloat 1.8s ease-in-out infinite;
+}
+
+/* Why Avaye Daroon: Awwwards 3D Spatial Sanctuary Section */
+.why-3d-bg-wrap {
+  will-change: transform;
+  transform: translate3d(0, 0, 0) scale(1.14);
+  transform-origin: center center;
+}
+
+.why-3d-spotlight {
+  background: radial-gradient(
+    720px circle at var(--why-sx, 50%) var(--why-sy, 40%),
+    rgba(254, 249, 238, 0.14),
+    rgba(206, 233, 219, 0.05) 45%,
+    transparent 72%
+  );
+  transition: opacity 300ms ease;
+}
+
+.why-card-perspective {
+  perspective: 1150px;
+}
+
+.why-3d-card {
+  position: relative;
+  transform-style: preserve-3d;
+  will-change: transform;
+  background: linear-gradient(
+    150deg,
+    rgba(14, 37, 29, 0.66) 0%,
+    rgba(24, 52, 42, 0.48) 100%
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(254, 249, 238, 0.2);
+  box-shadow: 0 24px 55px -12px rgba(6, 18, 13, 0.45);
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 240ms ease,
+    box-shadow 280ms ease;
+}
+
+.why-3d-card:hover {
+  border-color: rgba(206, 233, 219, 0.5);
+  box-shadow: 0 34px 75px -14px rgba(6, 18, 13, 0.62);
+}
+
+.why-3d-sheen {
+  background: radial-gradient(
+    360px circle at var(--gx, 50%) var(--gy, 50%),
+    rgba(254, 249, 238, 0.2),
+    rgba(206, 233, 219, 0.06) 40%,
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 240ms ease;
+  pointer-events: none;
+}
+
+.why-3d-card:hover .why-3d-sheen {
+  opacity: 1;
+}
+
+.why-depth-1 {
+  transform: translateZ(14px);
+}
+
+.why-depth-2 {
+  transform: translateZ(26px);
+}
+
+.why-depth-3 {
+  transform: translateZ(38px);
+}
+
+/* Floating 3D Scroll-Driven Botanical Leaf */
+.floating-leaf-stage {
+  perspective: 1200px;
+  perspective-origin: 50% 50%;
+  transform-style: preserve-3d;
+}
+
+.floating-scroll-leaf {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: auto;
+  width: clamp(78px, 10vw, 148px);
+  transform-origin: 50% 54%;
+  transform-style: preserve-3d;
+  will-change: transform, opacity;
+}
+
+.floating-leaf-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 22px 26px rgba(14, 37, 29, 0.22));
+  will-change: filter;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-3d-stage,
+  .hero-blend-group,
+  .hero-canvas-layer,
+  .hero-video-layer,
+  .hero-3d-foreground,
+  .why-3d-bg-wrap,
+  .why-3d-card,
+  .why-depth-1,
+  .why-depth-2,
+  .why-depth-3 {
+    transform: none !important;
+  }
+  .hero-cue-arrow {
+    animation: none;
+  }
+  .floating-leaf-stage {
+    display: none !important;
+  }
+}
+
+/* Print certificate nicely */
+@media print {
+  header,
+  footer,
+  aside,
+  .no-print,
+  .floating-leaf-stage {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}

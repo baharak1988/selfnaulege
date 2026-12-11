@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>هنر زیستن در لحظه: چگونه رنج‌های ذهنی را به آگاهی تبدیل کنیم؟ - آوای درون</title>
+<!-- Tailwind CSS v3 -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Vazirmatn Font -->
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "background": "#fef9ee",
+              "surface": "#fef9ee",
+              "on-secondary-fixed": "#141e0d",
+              "outline": "#727975",
+              "primary-container": "#243b32",
+              "on-primary-fixed": "#082018",
+              "on-error-container": "#93000a",
+              "tertiary-container": "#4d3006",
+              "on-primary": "#ffffff",
+              "on-secondary-container": "#5a6650",
+              "surface-container": "#f2ede2",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed-variant": "#3f4a36",
+              "inverse-surface": "#323029",
+              "on-tertiary-fixed": "#2a1700",
+              "surface-container-high": "#ede8dd",
+              "on-surface": "#1d1c15",
+              "secondary-container": "#d7e4c8",
+              "primary": "#0e251d",
+              "primary-fixed": "#cee9db",
+              "inverse-primary": "#b2ccc0",
+              "inverse-on-surface": "#f5f0e5",
+              "outline-variant": "#c2c8c3",
+              "surface-tint": "#4c6359",
+              "tertiary-fixed-dim": "#edbe88",
+              "error": "#ba1a1a",
+              "on-surface-variant": "#424845",
+              "surface-container-low": "#f8f3e8",
+              "secondary-fixed-dim": "#becbb0",
+              "on-error": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "on-background": "#1d1c15",
+              "primary-fixed-dim": "#b2ccc0",
+              "surface-container-highest": "#e7e2d7",
+              "on-primary-container": "#8ca599",
+              "on-tertiary-container": "#c29765",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#ffddb8",
+              "on-primary-fixed-variant": "#344c42",
+              "surface-dim": "#dedacf",
+              "on-tertiary-fixed-variant": "#604016",
+              "secondary-fixed": "#dae7cb",
+              "surface-variant": "#e7e2d7",
+              "surface-bright": "#fef9ee",
+              "secondary": "#56624c",
+              "tertiary": "#321c00",
+              "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "space-xl": "4rem",
+              "gutter": "2rem",
+              "space-sm": "1rem",
+              "space-md": "1.5rem",
+              "margin": "2.5rem",
+              "space-xs": "0.5rem",
+              "space-lg": "2.5rem"
+            },
+            "fontFamily": {
+              "headline-md": ["Vazirmatn"],
+              "label-md": ["Vazirmatn"],
+              "headline-sm": ["Vazirmatn"],
+              "label-lg": ["Vazirmatn"],
+              "body-md": ["Vazirmatn"],
+              "body-sm": ["Vazirmatn"],
+              "label-sm": ["Vazirmatn"],
+              "headline-xl": ["Vazirmatn"],
+              "headline-lg": ["Vazirmatn"],
+              "body-lg": ["Vazirmatn"]
+            },
+            "fontSize": {
+              "headline-md": ["24px", { "lineHeight": "34px", "fontWeight": "600" }],
+              "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }],
+              "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+              "label-lg": ["15px", { "lineHeight": "22px", "fontWeight": "500" }],
+              "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+              "body-sm": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+              "headline-xl": ["40px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "headline-lg": ["32px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+              "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Vazirmatn', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- TopAppBar -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm dark:shadow-none transition-all duration-300">
+<div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+<!-- Brand Logo -->
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary" href="#">
+                آوای درون
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">خانه</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">دوره‌ها</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">مسیر رشد</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">درباره ما</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary pb-1 text-label-md font-label-md" href="#">مجله</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex text-on-surface-variant dark:text-surface-variant hover:text-primary text-label-md font-label-md px-4 py-2 transition-colors" href="#">
+                    ورود
+                </a>
+<a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-xl text-label-md font-label-md hover:opacity-95 transition-all shadow-sm active:scale-98" href="#">
+                    شروع یادگیری
+                </a>
+<button aria-label="منو" class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="max-w-4xl mx-auto px-4 md:px-6 py-8 md:py-12">
+<!-- Breadcrumb -->
+<nav aria-label="مسیر راهنما" class="flex items-center gap-2 text-body-sm text-outline mb-6 overflow-x-auto whitespace-nowrap">
+<a class="hover:text-primary transition-colors" href="#">خانه</a>
+<span class="text-outline-variant">/</span>
+<a class="hover:text-primary transition-colors" href="#">مجله</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-medium">خودشناسی و ذهن‌آگاهی</span>
+</nav>
+<!-- Article Header -->
+<header class="mb-8">
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-secondary-container text-on-secondary-container px-3 py-1 rounded-full text-label-sm font-label-sm">خودشناسی و ذهن‌آگاهی</span>
+<span class="text-outline text-body-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">schedule</span>
+                    ۷ دقیقه زمان مطالعه
+                </span>
+</div>
+<h1 class="text-headline-lg md:text-headline-xl font-headline-xl text-on-background mb-6 leading-tight">
+                هنر زیستن در لحظه: چگونه رنج‌های ذهنی را به آگاهی تبدیل کنیم؟
+            </h1>
+<!-- Author & Date Meta -->
+<div class="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-surface-container-high">
+<div class="flex items-center gap-3">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="A professional portrait photograph of Dr. Sara Naseri, an Iranian woman with a warm, serene expression, wearing elegant minimalist attire against a soft neutral studio background with diffused lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDizVrr9bekJmhEW4W_un7JunsgX5D9PL8SEZtC240LXAG9NGK6fY_G-OlT921E3zfjq_hhRPAScovMDYjbc3oouGXmRJWaE97aKTBZ4iEPw6e4QF89zCd0-gg_JjefFtuS_BptAK1gmiIdedmrcETJ42dzmRbbR7sHwAHo8OKQ3G4k3MZjMZro12CbEaVhg0qMRSGIdPJgrXjYYZBMP3uaRF8d0dwMg5MdcfdhCHVb"/>
+<div>
+<div class="font-headline-sm text-on-surface">دکتر سارا ناصری</div>
+<div class="text-body-sm text-outline">پژوهشگر حوزه ذهن‌آگاهی و روانشناسی تحلیلی</div>
+</div>
+</div>
+<div class="flex items-center gap-4 text-body-sm text-outline">
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+                        ۲۵ آذر ۱۴۰۳
+                    </span>
+<button class="flex items-center gap-1 text-primary hover:text-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]">bookmark_border</span>
+                        ذخیره مقاله
+                    </button>
+</div>
+</div>
+</header>
+<!-- Featured Image -->
+<div class="mb-10 rounded-2xl overflow-hidden shadow-sm bg-surface-container-high">
+<div class="w-full h-[380px] md:h-[460px] bg-cover bg-center" data-alt="A serene and minimalist composition featuring a zen garden with smooth dark river stones and gentle ripples in a shallow pool of water, illuminated by soft morning sunlight filtering through sheer linen curtains, evoking deep tranquility and mindfulness in a warm cream and olive color palette." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDccgK4AZsyZ-guN-w4erXQz4T8w2Y3c2RpOecbMh0aUnUC7RHglMOqOpiirzY5G_krGKysSI8ZiQYYuL2XmkroLYX6JeKQJJPew1VF7cBKQLcT6G2GXKMwtvlZ-C-KUKNFJ2P1_LXrwKxvvwLv001Z-_mVcqHG89tDp8tu1Eh194OYAEB4MfUljQbrYYhEvH8VkCUn-a8pbwRpTwUocxbkZARUZPWNIjjvKe0ReqVI')"></div>
+</div>
+<!-- Article Body -->
+<article class="prose max-w-none text-body-lg text-on-surface space-y-6">
+<p class="lead text-body-lg font-medium leading-relaxed">
+                در دنیای پرسرعت امروز، ذهن ما مدام در حال دویدن میان گذشته‌ای که دیگر وجود ندارد و آینده‌ای که هنوز نیامده است. این رفت‌وآمد بی‌وقفه، بستر مناسبی برای تولید رنج‌های ذهنی و اضطراب فراهم می‌کند. اما راهکار چیست؟ چگونه می‌توان به این چرخه پایان داد؟
+            </p>
+<h2 class="text-headline-md font-headline-md text-primary mt-8 mb-4">آبان‌ماه درون: روبرو شدن با واقعیت لحظه حال</h2>
+<p>
+                بیشتر رنج‌هایی که انسان مدرن تجربه می‌کند، از جنس رویدادهای بیرونی نیست؛ بلکه محصول تفسیرها، قضاوت‌ها و مقاومت‌های ذهنی ما در برابر واقعیت است. هنگامی که می‌پذیریم اوضاع همان‌گونه است که هست، جنگ درونی ما متوقف می‌شود. این توقف جنگ، نقطه آغازین حضور و آگاهی راستین است.
+            </p>
+<!-- Blockquote -->
+<blockquote class="my-8 p-6 bg-surface-container-low border-s-4 border-primary rounded-r-xl italic text-headline-sm font-headline-sm text-primary-container">
+                «آگاهی، نوری است که تاریک‌ترین زوایای ناخودآگاه را روشن می‌کند. وقتی حضور را تجربه می‌کنی، رنج رنگ می‌بازد و جایش را به درک عمیق هستی می‌دهد.»
+            </blockquote>
+<p>
+                برای دستیابی به چنین حالتی، نیازی به ریاضت‌های سخت نیست. تمرین‌های ساده‌ی تنفس‌آگاهانه، تماشای بی‌قضاوت افکار و تمرکز بر حس‌های بدنی در هر لحظه، ابزارهای قدرتمندی هستند که ما را به خانه بازمی‌گردانند.
+            </p>
+<h3 class="text-headline-sm font-headline-sm text-on-surface mt-6 mb-3">سه گام کلیدی برای گذار از رنج به آگاهی:</h3>
+<ul class="space-y-3 list-disc list-inside text-body-lg marker:text-primary pr-2">
+<li><strong class="font-semibold">مشاهده بدون قضاوت:</strong> افکار و احساسات خود را مانند ابرهایی در آسمان ببینید که می‌آیند و می‌گذرند.</li>
+<li><strong class="font-semibold">توقف درنگ‌ناپذیر تنفس:</strong> با سه نفس عمیق و آگاهانه، سیستم عصبی خود را از حالت هشدار خارج کنید.</li>
+<li><strong class="font-semibold">پذیرش فعال:</strong> به جای جنگیدن با واقعیت موجود، از خود بپرسید: «در این لحظه دقیقاً چه چیزی واقعی است؟»</li>
+</ul>
+<p class="mt-6">
+                فرآیند رشد فردی یک خط مستقیم نیست؛ بلکه مارپیچی است که در آن بارها به نقاط مشابه برمی‌گردیم، اما این بار با سطح بالاتری از آگاهی و پختگی. صبوری با خود، مهربانانه‌ترین هدیه‌ای است که می‌توانید در این سفر به درون اهدا کنید.
+            </p>
+</article>
+<!-- Article Footer / Engagement Section -->
+<section class="mt-12 pt-8 border-t border-surface-container-high flex flex-col md:flex-row items-center justify-between gap-6">
+<!-- Rating Component -->
+<div class="flex items-center gap-3 bg-surface-container p-4 rounded-xl w-full md:w-auto justify-center">
+<span class="text-body-sm font-medium">امتیاز شما به این مقاله:</span>
+<div class="flex gap-1 text-tertiary-container">
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined cursor-pointer hover:scale-110 transition-transform">star</span>
+</div>
+<span class="text-body-sm text-outline">(۴.۸ از ۵)</span>
+</div>
+<!-- Share Actions -->
+<div class="flex items-center gap-3">
+<span class="text-body-sm text-outline">اشتراک‌گذاری:</span>
+<button aria-label="اشتراک‌گذاری" class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-highest text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">share</span>
+</button>
+<button aria-label="کپی لینک" class="p-2.5 rounded-full bg-surface-container hover:bg-surface-container-highest text-on-surface transition-colors">
+<span class="material-symbols-outlined text-[20px]">link</span>
+</button>
+</div>
+</section>
+<!-- Author Bio Card -->
+<div class="mt-10 p-6 bg-surface-container-low rounded-2xl flex flex-col sm:flex-row items-center gap-6">
+<img class="w-20 h-20 rounded-full object-cover shrink-0" data-alt="A professional studio portrait of Dr. Sara Naseri smiling gently, dressed in professional neutral tones against a warm, softly blurred background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCz25TZmLtzPeZeKnzEs6xPQfJmp8O-0MuzADoEgraNOI__h-fRn9Gf2ub_mBMSWCvDoIZIdcp2xfwEa4pH_9gZ0FgdNs0F9VHpzC8V0UVZ1KVDWG---RyWH7xRwDhFpnGGDkpH87bKTsewQdOd4P8UmjqofO9O8Lrd6qqeWUu5dFK-94MqzD24DMo1tJLkOGVeMBBaPaG9x12CQbMR9D9t6KuV0dFNdeUObB2DzdIf"/>
+<div class="text-center sm:text-right">
+<h4 class="font-headline-sm text-on-surface mb-1">درباره نویسنده: دکتر سارا ناصری</h4>
+<p class="text-body-sm text-outline mb-3">نویسنده، پژوهشگر و مدرس دوره‌های ذهن‌آگاهی و خودشناسی در آوای درون. علاقه‌مند به تلفیق حکمت کهن شرق با دستاوردهای روانشناسی مدرن.</p>
+<a class="text-primary font-medium text-label-md hover:underline inline-flex items-center gap-1" href="#">
+                    مشاهده تمامی مقالات نویسنده
+                    <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Comments Section -->
+<section class="mt-16">
+<h3 class="text-headline-md font-headline-md text-on-background mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">chat_bubble_outline</span>
+                نظرات کاربران (۳)
+            </h3>
+<!-- Comment Form -->
+<form class="bg-surface-container-low p-6 rounded-2xl mb-10 space-y-4">
+<h4 class="font-headline-sm text-on-surface mb-2">دیدگاه خود را بنویسید</h4>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<input class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="نام و نام خانوادگی" type="text"/>
+<input class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="ایمیل (منتشر نمی‌شود)" type="email"/>
+</div>
+<textarea class="w-full bg-surface border border-outline-variant rounded-xl px-4 py-3 text-body-sm focus:outline-none focus:border-primary" placeholder="متن دیدگاه..." rows="4"></textarea>
+<button class="bg-primary-container text-on-primary px-6 py-2.5 rounded-xl text-label-md font-label-md hover:opacity-95 transition-all" type="submit">
+                    ارسال دیدگاه
+                </button>
+</form>
+<!-- Comments List -->
+<div class="space-y-6">
+<!-- Comment 1 -->
+<div class="p-5 bg-surface-container-lowest rounded-2xl border border-surface-container-high space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold text-label-lg">ع</div>
+<div>
+<div class="font-medium text-on-surface text-label-lg">علیرضا مهدوی</div>
+<div class="text-body-sm text-outline">۲۶ آذر ۱۴۰۳</div>
+</div>
+</div>
+<button class="text-outline hover:text-primary text-label-sm">پاسخ</button>
+</div>
+<p class="text-body-md text-on-surface-variant pr-13">
+                        مقاله بسیار عمیق و کاربردی بود. به خصوص بخش مربوط به پذیرش فعال بسیار برای من راهگشا بود. سپاس از دکتر ناصری عزیز.
+                    </p>
+</div>
+<!-- Comment 2 -->
+<div class="p-5 bg-surface-container-lowest rounded-2xl border border-surface-container-high space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold text-label-lg">م</div>
+<div>
+<div class="font-medium text-on-surface text-label-lg">مرضیه رضایی</div>
+<div class="text-body-sm text-outline">۲۷ آذر ۱۴۰۳</div>
+</div>
+</div>
+<button class="text-outline hover:text-primary text-label-sm">پاسخ</button>
+</div>
+<p class="text-body-md text-on-surface-variant pr-13">
+                        خواندن این مقاله در شروع روز آرامش فوق‌العاده‌ای به من داد. تمرین‌های تنفسی را حتماً در برنامه‌ام خواهم گذاشت.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Related Articles -->
+<section class="mt-20">
+<div class="flex justify-between items-center mb-8">
+<h3 class="text-headline-md font-headline-md text-on-background">مقالات مرتبط</h3>
+<a class="text-primary hover:underline text-label-md font-label-md" href="#">مشاهده همه مقالات</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Related Card 1 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm border border-surface-container-high hover:shadow-md transition-shadow">
+<div class="w-full h-48 bg-cover bg-center" data-alt="A peaceful image of an open journal and a steaming ceramic cup of herbal tea on a rustic wooden desk, bathed in soft afternoon light with warm cream and earthy tones, inspiring reflection and journaling." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAZT7tMT74YxA56UWvf_9TZht3cDj2b8xy48V-1AZbRxmY4Kf0CudsfZ9MMzJQr5nud7Qdk72W1L7m49w7-DiqeDcX7L4H0Eb_lms8YDjlAbO1lb1Vt1XAsxt4QmFoYR-WJBZiq86EGRRPb43K-3YaHxUcrX8N7sGAixzheHfci0W4AbbIckDWrngHK3-27F8yIH-bapKhrkTn6OsqVs0T22E-WvGHV_rPRMSeDP1Sa')"></div>
+<div class="p-6 space-y-3">
+<span class="text-label-sm font-label-sm text-primary bg-primary-fixed px-2.5 py-1 rounded-full">ذهن‌آگاهی</span>
+<h4 class="font-headline-sm text-on-surface hover:text-primary transition-colors cursor-pointer">
+                            نقش نوشتن شبانه در تخلیه بارهای ذهنی و بهبود کیفیت خواب
+                        </h4>
+<p class="text-body-sm text-outline line-clamp-2">
+                            چگونه چند دقیقه نوشتن قبل از خواب می‌تواند آشفتگی‌های ذهن را آرام کند و خوابی عمیق‌تر به ارمغان بیاورد...
+                        </p>
+<div class="flex items-center justify-between pt-2 text-body-sm text-outline">
+<span>۵ دقیقه مطالعه</span>
+<a class="text-primary font-medium inline-flex items-center gap-1 hover:underline" href="#">
+                                مطالعه مقاله
+                                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Related Card 2 -->
+<article class="bg-surface-container-lowest rounded-2xl overflow-hidden shadow-sm border border-surface-container-high hover:shadow-md transition-shadow">
+<div class="w-full h-48 bg-cover bg-center" data-alt="A serene outdoor scene of a person walking mindfully along a quiet forest trail surrounded by tall green trees and soft filtered sunlight, embodying the spirit of self-discovery and inner peace." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDk2BdFiNoVRTqEgX0150hdYNgUX_pSQEi8tW2RdZi5E0KCV_2UKrRsTioQxzthmKtzNePvEVICpCWkAO62Qk1PsBqDmfYKSa_ifia9nDllpY7vN9Ssl0wADwr0Rz3JjbFO9bP7P2JEsqIrpmVIzMNR7RchtHia6ZJXW3pE96JOgolfs2gczOZQDS9iQgkMWWwvCZVFKWEbFmWA5IKr1e0t7qlXVTXmVWNEp4AlDcrO')"></div>
+<div class="p-6 space-y-3">
+<span class="text-label-sm font-label-sm text-primary bg-primary-fixed px-2.5 py-1 rounded-full">خودشناسی</span>
+<h4 class="font-headline-sm text-on-surface hover:text-primary transition-colors cursor-pointer">
+                            هنر تنهایی: چرا خلوت با خود برای رشد فردی ضروری است؟
+                        </h4>
+<p class="text-body-sm text-outline line-clamp-2">
+                            در دنیایی که مدام از ما می‌خواهد در دسترس باشیم، پیدا کردن لحظاتی برای خلوت با خویشتن، کلید اصلی کشف پتانسیل‌های درونی است...
+                        </p>
+<div class="flex items-center justify-between pt-2 text-body-sm text-outline">
+<span>۶ دقیقه مطالعه</span>
+<a class="text-primary font-medium inline-flex items-center gap-1 hover:underline" href="#">
+                                مطالعه مقاله
+                                <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-high dark:bg-inverse-surface mt-20 pt-12 pb-8">
+<div class="w-full px-4 md:px-space-xl max-w-7xl mx-auto flex flex-col gap-space-md">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6 pb-8 border-b border-outline-variant/30">
+<div class="space-y-2">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">آوای درون</div>
+<p class="text-body-sm text-outline max-w-sm">پلتفرم تخصصی آموزش خودشناسی، ذهن‌آگاهی و مسیر رشد فردی برای زندگی آگاهانه‌تر.</p>
+</div>
+<div class="flex flex-wrap gap-8">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">درباره ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">تماس با ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">قوانین و مقررات</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 text-label-md font-label-md" href="#">سوالات متداول</a>
+</div>
+</div>
+<div class="flex flex-col sm:flex-row justify-between items-center gap-4 text-body-sm text-outline">
+<div>تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون</div>
+<div class="flex items-center gap-4">
+<span class="hover:text-primary cursor-pointer transition-colors">اینستاگرام</span>
+<span class="hover:text-primary cursor-pointer transition-colors">تلگرام</span>
+<span class="hover:text-primary cursor-pointer transition-colors">لینکدین</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

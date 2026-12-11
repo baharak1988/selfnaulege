@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قوانین و حریم خصوصی - آوای درون</title>
+  <meta name="description" content="شرایط استفاده، قوانین ثبت‌نام در دوره‌ها، گارانتی بازگشت وجه و سیاست حفظ حریم خصوصی در آوای درون." />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary min-h-screen flex flex-col">
+
+  <!-- TopAppBar -->
+  <header class="sticky top-0 z-50 glass-surface border-b border-outline-variant/15 shadow-sm">
+    <div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+      <a class="text-headline-md font-headline-md font-extrabold text-primary flex items-center gap-2.5 shrink-0" href="index.html">
+        <span class="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold shadow-sm">آ</span>
+        <span>آوای درون</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="index.html">خانه</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="courses.html">دوره‌ها</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="dashboard.html">مسیر رشد</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="about.html">درباره ما</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="magazine.html">مجله</a>
+        <a class="text-on-surface-variant hover:text-primary transition-colors duration-200 text-label-md font-label-md whitespace-nowrap" href="contact.html">تماس با ما</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <div id="header-auth-area" class="flex items-center gap-3">
+          <a class="hidden sm:inline-block text-on-surface-variant hover:text-primary text-label-md font-label-md transition-colors" href="auth.html">ورود</a>
+          <a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-xl font-label-md text-label-md hover:bg-primary transition-all shadow-sm" href="courses.html">شروع یادگیری</a>
+        </div>
+        <button type="button" aria-label="منوی موبایل" class="md:hidden text-primary p-2 rounded-lg hover:bg-surface-container transition-colors cursor-pointer" id="mobile-menu-btn">
+          <span class="material-symbols-outlined">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Drawer -->
+  <div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex-col p-6" id="mobile-menu">
+    <div class="flex justify-between items-center mb-8">
+      <a href="index.html" class="text-headline-md font-extrabold text-primary">آوای درون</a>
+      <button type="button" aria-label="بستن منو" class="text-primary p-2 cursor-pointer" id="close-mobile-menu">
+        <span class="material-symbols-outlined text-2xl">close</span>
+      </button>
+    </div>
+    <div class="flex flex-col gap-5 text-xl font-semibold">
+      <a class="text-on-surface-variant" href="index.html">خانه</a>
+      <a class="text-on-surface-variant" href="courses.html">دوره‌ها</a>
+      <a class="text-on-surface-variant" href="dashboard.html">مسیر رشد</a>
+      <a class="text-on-surface-variant" href="about.html">درباره ما</a>
+      <a class="text-on-surface-variant" href="magazine.html">مجله</a>
+      <a class="text-on-surface-variant" href="contact.html">تماس با ما</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="max-w-4xl mx-auto px-4 md:px-6 py-12 md:py-16 w-full flex-grow space-y-10">
+    <div class="space-y-4 text-center">
+      <span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container text-label-sm">شفافیت و تعهد</span>
+      <h1 class="text-headline-lg md:text-headline-xl text-primary font-bold">قوانین، مقررات و حریم خصوصی آوای درون</h1>
+      <p class="text-body-md text-on-surface-variant max-w-2xl mx-auto">هدف ما خلق فضایی امن، محترمانه و شفاف برای یادگیری عمیق و خودشناسی است.</p>
+    </div>
+
+    <div class="space-y-6">
+      <section class="bg-surface-container-lowest p-6 md:p-8 rounded-2xl border border-outline-variant/20 shadow-sm space-y-3">
+        <h2 class="text-headline-sm font-bold text-primary flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary-container">verified_user</span>
+          ۱. دسترسی به دوره‌ها و حقوق مالکیت معنوی
+        </h2>
+        <p class="text-body-md text-on-surface-variant leading-relaxed">
+          تمامی ویدیوها، فایل‌های صوتی، جزوات و تمرین‌های منتشرشده در آوای درون حاصل پژوهش و تلاش اساتید مجموعه است. ثبت‌نام در هر دوره به معنای دسترسی مادام‌العمر و شخصی دانش‌پذیر به محتوای آن است و بازنشر تجاری بدون هماهنگی مجاز نیست.
+        </p>
+      </section>
+
+      <section class="bg-surface-container-lowest p-6 md:p-8 rounded-2xl border border-outline-variant/20 shadow-sm space-y-3">
+        <h2 class="text-headline-sm font-bold text-primary flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary-container">workspace_premium</span>
+          ۲. گارانتی ۷ روزه بازگشت وجه
+        </h2>
+        <p class="text-body-md text-on-surface-variant leading-relaxed">
+          چنانچه تا ۷ روز پس از ثبت‌نام، احساس کردید محتوای دوره با نیازهای فعلی شما همسو نیست، می‌توانید از طریق صفحه تماس با ما یا پشتیبانی تلگرام درخواست خود را ثبت کنید تا وجه بدون هیچ پرسشی بازگردانده شود.
+        </p>
+      </section>
+
+      <section class="bg-surface-container-lowest p-6 md:p-8 rounded-2xl border border-outline-variant/20 shadow-sm space-y-3">
+        <h2 class="text-headline-sm font-bold text-primary flex items-center gap-2">
+          <span class="material-symbols-outlined text-primary-container">lock</span>
+          ۳. حفاظت از حریم خصوصی و داده‌های فردی
+        </h2>
+        <p class="text-body-md text-on-surface-variant leading-relaxed">
+          اطلاعات پیشرفت دوره‌ها، یادداشت‌ها و نشانک‌های شما به صورت محرمانه نگهداری می‌شود و در اختیار اشخاص ثالث قرار نمی‌گیرد. برای پرسش‌های حقوقی یا حذف حساب کاربری، از صفحه <a href="contact.html" class="text-primary underline">تماس با ما</a> اقدام کنید.
+        </p>
+      </section>
+    </div>
+
+    <div class="text-center pt-4">
+      <a href="courses.html" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary-container text-on-primary text-label-lg hover:bg-primary transition-colors">
+        <span>بازگشت به دوره‌های آموزشی</span>
+        <span class="material-symbols-outlined text-sm">arrow_back</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-surface-container-high mt-auto">
+    <div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-body-sm text-on-surface-variant">
+      <div class="text-headline-md font-bold text-primary">آوای درون</div>
+      <div class="flex flex-wrap justify-center gap-6">
+        <a class="hover:text-primary transition-colors" href="index.html">خانه</a>
+        <a class="hover:text-primary transition-colors" href="courses.html">دوره‌ها</a>
+        <a class="hover:text-primary transition-colors" href="about.html">درباره ما</a>
+        <a class="hover:text-primary transition-colors" href="contact.html">تماس با ما</a>
+      </div>
+      <p>تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

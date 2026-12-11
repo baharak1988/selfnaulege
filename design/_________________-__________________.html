@@ -1,0 +1,615 @@
+<!DOCTYPE html><html dir="rtl" lang="fa"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>رشدینو | خودت را کشف کن، زندگی‌ات را دوباره بساز</title>
+<!-- Tailwind CSS Config -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+              "surface-container-highest": "#e7e2d7",
+              "primary": "#0e251d",
+              "on-background": "#1d1c15",
+              "surface-container-high": "#ede8dd",
+              "tertiary-container": "#4d3006",
+              "on-error": "#ffffff",
+              "surface-bright": "#fef9ee",
+              "on-secondary-fixed": "#141e0d",
+              "tertiary-fixed-dim": "#edbe88",
+              "error-container": "#ffdad6",
+              "surface-container": "#f2ede2",
+              "on-secondary-container": "#5a6650",
+              "on-primary-fixed-variant": "#344c42",
+              "tertiary": "#321c00",
+              "inverse-surface": "#323029",
+              "on-tertiary-container": "#c29765",
+              "on-primary": "#ffffff",
+              "secondary-container": "#d7e4c8",
+              "on-tertiary-fixed": "#2a1700",
+              "on-error-container": "#93000a",
+              "error": "#ba1a1a",
+              "surface-container-lowest": "#ffffff",
+              "on-surface-variant": "#424845",
+              "primary-container": "#243b32",
+              "outline": "#727975",
+              "primary-fixed": "#cee9db",
+              "on-surface": "#1d1c15",
+              "surface-tint": "#4c6359",
+              "on-secondary-fixed-variant": "#3f4a36",
+              "primary-fixed-dim": "#b2ccc0",
+              "surface": "#fef9ee",
+              "outline-variant": "#c2c8c3",
+              "surface-container-low": "#f8f3e8",
+              "on-tertiary-fixed-variant": "#604016",
+              "secondary-fixed": "#dae7cb",
+              "surface-dim": "#dedacf",
+              "secondary": "#56624c",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed-dim": "#becbb0",
+              "on-secondary": "#ffffff",
+              "background": "#fef9ee",
+              "tertiary-fixed": "#ffddb8",
+              "surface-variant": "#e7e2d7",
+              "inverse-on-surface": "#f5f0e5",
+              "on-primary-fixed": "#082018",
+              "inverse-primary": "#b2ccc0",
+              "on-primary-container": "#8ca599"
+            },
+            "borderRadius": {
+              "DEFAULT": "0.25rem",
+              "lg": "0.5rem",
+              "xl": "0.75rem",
+              "full": "9999px"
+            },
+            "spacing": {
+              "space-xl": "4rem",
+              "margin": "2.5rem",
+              "space-xs": "0.5rem",
+              "space-sm": "1rem",
+              "space-md": "1.5rem",
+              "space-lg": "2.5rem",
+              "gutter": "2rem"
+            },
+            "fontFamily": {
+              "label-sm": ["Vazirmatn"],
+              "headline-md": ["Vazirmatn"],
+              "headline-sm": ["Vazirmatn"],
+              "headline-lg": ["Vazirmatn"],
+              "body-sm": ["Vazirmatn"],
+              "body-lg": ["Vazirmatn"],
+              "label-lg": ["Vazirmatn"],
+              "body-md": ["Vazirmatn"],
+              "headline-xl": ["Vazirmatn"],
+              "label-md": ["Vazirmatn"]
+            },
+            "fontSize": {
+              "label-sm": ["11px", { "lineHeight": "16px", "fontWeight": "500" }],
+              "headline-md": ["24px", { "lineHeight": "34px", "fontWeight": "600" }],
+              "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "500" }],
+              "headline-lg": ["32px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+              "body-sm": ["14px", { "lineHeight": "24px", "fontWeight": "400" }],
+              "body-lg": ["18px", { "lineHeight": "32px", "fontWeight": "400" }],
+              "label-lg": ["15px", { "lineHeight": "22px", "fontWeight": "500" }],
+              "body-md": ["16px", { "lineHeight": "28px", "fontWeight": "400" }],
+              "headline-xl": ["40px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+              "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }]
+            }
+          }
+        }
+      }
+    </script>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<style>
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+            background-color: #fef9ee;
+            color: #1d1c15;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-primary-container selection:text-on-primary">
+<!-- 1. Top Sticky Header -->
+<header class="sticky top-0 z-50 bg-surface dark:bg-inverse-surface shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center w-full px-4 md:px-space-xl max-w-7xl mx-auto py-4">
+<!-- Brand Logo -->
+<a class="text-headline-md font-headline-md font-extrabold text-primary dark:text-inverse-primary flex items-center gap-2" href="#">
+<span class="w-8 h-8 rounded-lg bg-primary text-on-primary flex items-center justify-center text-sm font-bold">ر</span>
+                رشدینو
+            </a>
+<!-- Navigation Links (Desktop) -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary pb-1 text-label-lg font-label-lg" href="#">خانه</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 text-label-lg font-label-lg" href="#courses">دوره‌ها</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 text-label-lg font-label-lg" href="#path">مسیر رشد</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 text-label-lg font-label-lg" href="#about">درباره ما</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary transition-colors duration-200 text-label-lg font-label-lg" href="#blog">مجله</a>
+</nav>
+<!-- Actions -->
+<div class="flex items-center gap-4">
+<a class="hidden sm:inline-block text-on-surface-variant hover:text-primary text-label-lg font-label-lg transition-colors" href="#">ورود</a>
+<a class="bg-primary-container text-on-primary px-5 py-2.5 rounded-xl font-label-md text-label-md hover:bg-primary transition-all shadow-sm hover:scale-[0.98]" href="#courses">
+                    شروع یادگیری
+                </a>
+<button aria-label="منوی موبایل" class="md:hidden text-primary" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Menu Drawer (Hidden by default) -->
+<div class="fixed inset-0 z-50 bg-background/95 backdrop-blur-md hidden flex flex-col p-6" id="mobile-menu">
+<div class="flex justify-between items-center mb-8">
+<span class="text-headline-md font-extrabold text-primary">رشدینو</span>
+<button class="text-primary p-2" id="close-mobile-menu">
+<span class="material-symbols-outlined text-2xl">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-6 text-xl font-semibold">
+<a class="text-primary" href="#">خانه</a>
+<a class="text-on-surface-variant" href="#courses">دوره‌ها</a>
+<a class="text-on-surface-variant" href="#path">مسیر رشد</a>
+<a class="text-on-surface-variant" href="#about">درباره ما</a>
+<a class="text-on-surface-variant" href="#blog">مجله</a>
+</div>
+<div class="mt-auto pt-6 border-t border-outline-variant flex flex-col gap-4">
+<a class="w-full py-3 text-center rounded-xl bg-primary-container text-on-primary font-medium" href="#">ورود / ثبت‌نام</a>
+</div>
+</div>
+<!-- 2. Hero Section -->
+<section class="relative overflow-hidden h-[600px] flex items-center px-4 md:px-space-xl max-w-7xl mx-auto rounded-3xl my-6 shadow-2xl text-white"><div class="absolute inset-0 bg-cover bg-center -z-20" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDGxLMJECzTdS2AGBzVTcoCbnLqwgRJIrCX6TQCL9u06A9MCcB-q_MrWBfq0J208PP_LW00U0mLiQPoLNuvMZgesEj3Y8Esx6Hblqucdm4nVYsKd61iAbTy8wCogkjrJtgtZ8N2ItYskRLa6ysHh2G_LlnKGtshlJxdkBGrmZU8422nlItcQWub1RTuWdL4axSRufyYZ_OSxbSIDTd9-ilSm8qWboDcTb4-yd4V_S1cPNJTb2T-J4REqg'); transform: scaleX(-1);"></div><div class="absolute inset-0 bg-gradient-to-l from-surface/95 via-surface/80 to-surface/40 -z-10"></div><div class="max-w-2xl text-right flex flex-col gap-6 z-10 text-on-background mt-8"><div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-high backdrop-blur-md text-on-background font-label-sm text-label-sm self-start border border-outline-variant/30"><span class="material-symbols-outlined text-sm">spa</span><span>خودت را کشف کن، زندگی‌ات را دوباره بساز</span></div><h1 class="text-headline-xl font-headline-xl text-on-background leading-tight text-3xl">نسخه آگاه‌تر و قدرتمندتر خودت را بساز</h1><p class="text-body-lg font-body-lg text-on-surface-variant max-w-xl text-base">با آموزش‌های کاربردی در مسیر خودشناسی، رشد فردی و تغییر نگرش، قدم‌به‌قدم به زندگی دلخواهت نزدیک‌تر شو.</p><div class="flex flex-wrap gap-4 pt-4"><a class="bg-surface text-primary px-8 py-4 rounded-xl font-label-lg text-label-lg hover:bg-surface-bright transition-all shadow-lg flex items-center gap-2" href="#courses"><span>مشاهده دوره‌ها</span><span class="material-symbols-outlined text-sm">cloud_upload</span></a><a class="bg-surface-container-high text-on-background px-8 py-4 rounded-xl font-label-lg text-label-lg hover:bg-surface-container-highest transition-all border border-outline-variant/40" href="#path">مسیر رشد من</a></div></div></section>
+<!-- 3. Popular Courses Section -->
+<section class="py-20 bg-surface-container-low" id="courses">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">دوره‌های تخصصی رشد فردی</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">از اینجا مسیر رشدت را شروع کن</h2>
+<p class="text-body-md text-on-surface-variant mt-3">دوره‌هایی طراحی شده برای تغییر عمیق و پایدار در ابعاد گوناگون زندگی فردی و حرفه‌ای</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Course 1 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 flex flex-col group">
+<div class="relative overflow-hidden h-48">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An elegant, minimalist editorial image depicting a journal opened to a blank page next to a smooth river stone and a minimalist sprig of eucalyptus on a warm cream surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKfKhFqDEyh-pjSMJ8w43FRaJJ7sly7e6NQq-s3cPKc5SsU3TdJqMNdrVEXIA1iATf-xzGyc1rUmSdWnjd8nKGirfufgNSHYJQSwOpAr5t3BDv0w_BcYt30FVas1xJdYIzVcGNcnjci297b5A2IB2-DF7x19lD1FTs4abGFrj0WwBP3ce3dMSBFy2Z8pW5CsujUeAwRyua0nqctL-IAnPqWbsdKImsuEBTJbWoRRTS">
+<div class="absolute top-3 right-3 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-bold text-primary">محبوب‌ترین</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>۱۲ ساعت آموزش</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-sm">menu_book</span>
+<span>۲۴ درس</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">خودشناسی و کشف ارزش‌های فردی</h3>
+<p class="text-body-sm text-on-surface-variant mb-6 flex-grow">شناخت عمیق نقاط قوت، ارزش‌های درونی و رسالت شخصی برای اتخاذ تصمیمات درست در زندگی.</p>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between mt-auto">
+<div>
+<span class="text-body-sm text-on-surface-variant block">مدرس: دکتر آرش راد</span>
+<span class="text-headline-sm font-bold text-primary">۴۸۰,۰۰۰ تومان</span>
+</div>
+<a class="bg-primary-container text-on-primary px-4 py-2 rounded-xl text-label-md font-medium hover:bg-primary transition-colors" href="#">مشاهده دوره</a>
+</div>
+</div>
+</div>
+<!-- Course 2 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 flex flex-col group">
+<div class="relative overflow-hidden h-48">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A refined, modern flat-lay composition featuring an elegant ceramic cup, a leather-bound planner, and a delicate blooming branch against a warm textured background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgdvOqMwXhRFym8GRTqTt3OAzE6hnG92Gj3fhZYcTje6XbDCWcdQazhTf4_pa-erjePKgrmNcQrpXgWGtRKbLyILj905ztaQeY_NmUXH3gtNYvHL9pPUZbCaPx0nQHFLpzauh1kJ51rFbOXzHIpN9ijRhWHBU1qg80OI-W_Lb5Ngc_BG5SeCnETG1P2eVcC8Za1q8xBk9vPFK5ViUcIwZ-LTTtr_axnnsR3zFiFztZ">
+<div class="absolute top-3 right-3 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-bold text-primary">پرفروش</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>۱۰ ساعت آموزش</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-sm">menu_book</span>
+<span>۱۸ درس</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">ذهنیت رشد و باورهای محدودکننده</h3>
+<p class="text-body-sm text-on-surface-variant mb-6 flex-grow">شناسایی و شکستن حصارهای ذهنی بازدارنده و جایگزین کردن آن‌ها با الگوهای فکری توانمندساز.</p>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between mt-auto">
+<div>
+<span class="text-body-sm text-on-surface-variant block">مدرس: سارا کمالی</span>
+<span class="text-headline-sm font-bold text-primary">۵۲۰,۰۰۰ تومان</span>
+</div>
+<a class="bg-primary-container text-on-primary px-4 py-2 rounded-xl text-label-md font-medium hover:bg-primary transition-colors" href="#">مشاهده دوره</a>
+</div>
+</div>
+</div>
+<!-- Course 3 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 flex flex-col group">
+<div class="relative overflow-hidden h-48">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An inspiring minimalist editorial photograph showing an abstract play of natural light and shadows on a textured cream wall." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALCGdW4vMKbNLSekABnvsMjZIvvOJGEG-64DifOD289ED-u8aq46pW7K6G6Kb6Q6pbE6CE9CVvT02UT0BfsH4m42a1c_s2C4IQsRhsf_QYnF5KKO025hxeyjnoAtDKm6JhwSCyjRKBfu7oK9S1V30cFM_1nHxQMrM-rBY-2DwnjUA96dbHnhGvzvKzfAL8WMctv2AduN1f7x8ezk84d-11f7R1XMkRs7RTFLsLYmbr">
+<div class="absolute top-3 right-3 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-bold text-primary">پیشنهاد ویژه</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>۱۴ ساعت آموزش</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-sm">menu_book</span>
+<span>۳۰ درس</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">قانون جذب و قدرت تمرکز</h3>
+<p class="text-body-sm text-on-surface-variant mb-6 flex-grow">اصول علمی و کاربردی تمرکز ذهن و همسوسازی فرکانس درونی با اهداف بزرگ زندگی.</p>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between mt-auto">
+<div>
+<span class="text-body-sm text-on-surface-variant block">مدرس: دکتر آرش راد</span>
+<span class="text-headline-sm font-bold text-primary">۶۵۰,۰۰۰ تومان</span>
+</div>
+<a class="bg-primary-container text-on-primary px-4 py-2 rounded-xl text-label-md font-medium hover:bg-primary transition-colors" href="#">مشاهده دوره</a>
+</div>
+</div>
+</div>
+<!-- Course 4 -->
+<div class="bg-surface rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 border border-outline-variant/20 flex flex-col group">
+<div class="relative overflow-hidden h-48">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A tranquil minimalist image of calm water surface reflecting a soft, overcast sky with subtle ripples." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAiZStGXegY2tn3gQbx9CdWwDd4ajLpPt5TtP7yzB40lIUVbLKv7P-yLEfqbGlgzpfmeZjo9PtQ1B0kB_gVjvZcPkAiGFFuEHqysVa37Bnj5E95ErekUBk9AXT3cYV4Gf1cslbLMBvVUBoNTYOh0eW0KEzCyMK7gc2h9wR07RPs-eCYlFkjyttjHa28JyIFfxsu96GUtrOAUQThWvzI9PjFg2RWcFaABGWx7PP3nT3L">
+<div class="absolute top-3 right-3 bg-surface/90 backdrop-blur-md px-3 py-1 rounded-full text-label-sm font-bold text-primary">جدید</div>
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>۸ ساعت آموزش</span>
+<span class="mx-1">•</span>
+<span class="material-symbols-outlined text-sm">menu_book</span>
+<span>۱۶ درس</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">مدیریت احساسات و آرامش درونی</h3>
+<p class="text-body-sm text-on-surface-variant mb-6 flex-grow">راهکارهای علمی هوش هیجانی برای عبور از طوفان‌های عاطفی و دستیابی به آرامش پایدار.</p>
+<div class="pt-4 border-t border-outline-variant/20 flex items-center justify-between mt-auto">
+<div>
+<span class="text-body-sm text-on-surface-variant block">مدرس: مریم ناصری</span>
+<span class="text-headline-sm font-bold text-primary">۳۹۰,۰۰۰ تومان</span>
+</div>
+<a class="bg-primary-container text-on-primary px-4 py-2 rounded-xl text-label-md font-medium hover:bg-primary transition-colors" href="#">مشاهده دوره</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Learning Path Section -->
+<section class="py-20 bg-surface" id="path">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">نقشه راه تحول فردی</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">مسیر رشد تو، از یک قدم شروع می‌شود</h2>
+<p class="text-body-md text-on-surface-variant mt-3">چهار مرحله ساختاریافته برای بازآفرینی آگاهانه زندگی و دستیابی به پتانسیل‌های واقعی</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+<!-- Step 1 -->
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 relative group hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-primary text-on-primary flex items-center justify-center text-headline-sm font-bold mb-6 shadow-md">
+                        ۰۱
+                    </div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">خودشناسی</h3>
+<p class="text-body-sm text-on-surface-variant">شناخت دقیق نقاط قوت، ضعف، علایق بنیادین و ارزش‌های محوری زندگی شما.</p>
+</div>
+<!-- Step 2 -->
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 relative group hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-secondary text-on-secondary flex items-center justify-center text-headline-sm font-bold mb-6 shadow-md">
+                        ۰۲
+                    </div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">تغییر باورها</h3>
+<p class="text-body-sm text-on-surface-variant">شناسایی الگوهای ذهنی کهنه و بازنویسی نظام باوری بر اساس پتانسیل نامحدود.</p>
+</div>
+<!-- Step 3 -->
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 relative group hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-primary-container text-on-primary flex items-center justify-center text-headline-sm font-bold mb-6 shadow-md">
+                        ۰۳
+                    </div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">ساخت ذهنیت قدرتمند</h3>
+<p class="text-body-sm text-on-surface-variant">پرورش تمرکز، تاب‌آوری بالا و انضباط درونی برای مواجهه با چالش‌ها.</p>
+</div>
+<!-- Step 4 -->
+<div class="bg-surface-container-low p-8 rounded-2xl border border-outline-variant/20 relative group hover:border-primary transition-all">
+<div class="w-14 h-14 rounded-2xl bg-surface-container-highest text-primary flex items-center justify-center text-headline-sm font-bold mb-6 shadow-md">
+                        ۰۴
+                    </div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">خلق سبک زندگی دلخواه</h3>
+<p class="text-body-sm text-on-surface-variant">طراحی روزانه و پیاده‌سازی عادت‌های پایدار برای تجلی اهداف و رویاها.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Why Roshdino Section -->
+<section class="py-20 bg-surface-container-high">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">ارزش‌های بنیادین ما</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">چرا رشدینو؟</h2>
+<p class="text-body-md text-on-surface-variant mt-3">تفاوت ما در تعهد عمیق به کیفیت محتوا، رویکرد علمی و همراهی مستمر در مسیر شماست</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-2xl">science</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">محتوای علمی و کاربردی</h3>
+<p class="text-body-sm text-on-surface-variant">ترکیب آخرین دستاوردهای روان‌شناسی مدرن با سنت‌های اصیل خودشناسی و ذهن‌آگاهی.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-2xl">support_agent</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">مربیگری و راهبری اختصاصی</h3>
+<p class="text-body-sm text-on-surface-variant">پشتیبانی و راهنمایی گام‌به‌گام توسط متخصصان مجرب در طول دوره یادگیری.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">جامعه پویا و هم‌دل</h3>
+<p class="text-body-sm text-on-surface-variant">ارتباط با هزاران فرد هم‌مسیر که دغدغه رشد و بهبود فردی دارند.</p>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-2xl">verified</span>
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">تضمین اثربخشی</h3>
+<p class="text-body-sm text-on-surface-variant">تمرینات عملی و ساختاریافته که تغییرات واقعی و ملموس در زندگی ایجاد می‌کنند.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Instructor Section -->
+<section class="py-20 bg-surface" id="about">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">اساتید برجسته</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">از تجربه کسانی یاد بگیر که مسیر را می‌شناسند</h2>
+<p class="text-body-md text-on-surface-variant mt-3">تیمی از متخصصان، پژوهشگران و مربیان باسابقه در حوزه توسعه فردی و روان‌شناسی</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Instructor 1 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 text-center p-8 flex flex-col items-center">
+<div class="w-32 h-32 rounded-full overflow-hidden mb-6 border-4 border-surface shadow-md">
+<img class="w-full h-full object-cover" data-alt="A professional, warm high-end editorial portrait of an Iranian male psychologist in his 40s" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUsenNz-b4-WsbWGfUYdCQL6AEwKaL8eXXuodkyfTcL6TxQ5R1QOsK-VTJcChhN9o2uqO6faHUMJbO07to4zdZyp6JEz7Ky4pZfxH6a8XOpaoioIqiNqXi-ENCvp9vTnffMGDqBWFbtcGa5ZIxJhYeFIQfhbg_jtM4095KAj0oQQx901UDFhYn3jAtMULFwOCcF7t_9Dmh7Y0t2_BEVrte6-z2Wq-3yy_1c5t5mRwH">
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">دکتر آرش راد</h3>
+<span class="text-label-md text-on-surface-variant mb-4">پژوهشگر و مدرس روان‌شناسی رشد</span>
+<p class="text-body-sm text-on-surface-variant mb-6">بنیان‌گذار رشدینو با بیش از ۱۵ سال سابقه پژوهش و تدریس در حوزه خودشناسی و تحول فردی.</p>
+<div class="flex gap-3 mt-auto">
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">school</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">public</span>
+</span>
+</div>
+</div>
+<!-- Instructor 2 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 text-center p-8 flex flex-col items-center">
+<div class="w-32 h-32 rounded-full overflow-hidden mb-6 border-4 border-surface shadow-md">
+<img class="w-full h-full object-cover" data-alt="A professional, sophisticated portrait of an Iranian female mindfulness coach in her 30s" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_CrfDBJNpQOPPD13_t2E_smWh3Q3UVSykPERD5i3CVbbRoO-WTYlxxo_Ibbkn7SPFCX-2xD6NySc7b7H1pyun4LLd8vnPPYfoHItODt7dHxQFWRQ808AvCoouvKfWYEYe7pGV1xYL2nN721iXW_bu-eodbZciqdh6GX1WEALdtejDqnLlo7gu-PI2XIBBfrd68rn8XsDUCuts1r-5GN_e-PkX0dBCjNv6o8ENxJ-Y">
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">سارا کمالی</h3>
+<span class="text-label-md text-on-surface-variant mb-4">متخصص ذهنیت رشد و هوش هیجانی</span>
+<p class="text-body-sm text-on-surface-variant mb-6">نویسنده و مشاور توسعه فردی، همراه هزاران دانش‌پذیر در مسیر غلبه بر باورهای محدودکننده.</p>
+<div class="flex gap-3 mt-auto">
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">school</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">public</span>
+</span>
+</div>
+</div>
+<!-- Instructor 3 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 text-center p-8 flex flex-col items-center">
+<div class="w-32 h-32 rounded-full overflow-hidden mb-6 border-4 border-surface shadow-md">
+<img class="w-full h-full object-cover" data-alt="A refined, professional portrait of an Iranian male executive coach" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAn2NcLi7v7syzfX9j0WGyO_ryRZPUuZtu-dGuTTLeG98sRvaLGT44m0JkPQl72ftycQVrmKYQI9mbjy9gJu_3vSDAk09snNH2lgxq6Qsixy_nRgj_LgESVnjp0KeoG0jZimqTx0bsreqIA7hA-iRDhusZAxd5KGwaflJpYo37HyzIcj1bRgSOvlwhZi85AZIWkBzJV6J1WN6CI1DaPDi0WLx0qvINIrqQn-2emIpbd">
+</div>
+<h3 class="text-headline-sm font-headline-sm text-primary mb-3">مهدی ناصری</h3>
+<span class="text-label-md text-on-surface-variant mb-4">مربی ارشد عادت‌سازی و لایف کوچینگ</span>
+<p class="text-body-sm text-on-surface-variant mb-6">متخصص طراحی سیستم‌های شخصی برای دستیابی به اهداف بلندمدت و ایجاد عادت‌های پایدار.</p>
+<div class="flex gap-3 mt-auto">
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">school</span>
+</span>
+<span class="w-8 h-8 rounded-full bg-surface flex items-center justify-center text-primary shadow-sm">
+<span class="material-symbols-outlined text-sm">public</span>
+</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Testimonials Section -->
+<section class="py-20 bg-surface-container-high">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">داستان‌های موفقیت</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">تجربه کسانی که مسیر رشد را شروع کردند</h2>
+<p class="text-body-md text-on-surface-variant mt-3">روایت واقعی دانش‌پذیرانی که زندگی خود را پس از همراهی با رشدینو دگرگون کردند</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-4 block">format_quote</span>
+<p class="text-body-md text-on-surface mb-6">«دوره‌های خودشناسی رشدینو دیدگاه من نسبت به خودم و توانمندی‌هایم را کاملاً تغییر داد. حالا با اعتمادبه‌نفس بیشتری برای اهدافم قدم برمی‌دارم.»</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold">ع.م</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary">علیرضا محمدی</h4>
+<span class="text-body-sm text-on-surface-variant">دانش‌پذیر دوره خودشناسی</span>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-4 block">format_quote</span>
+<p class="text-body-md text-on-surface mb-6">«بزرگترین دستاورد من در رشدینو، شناخت و شکستن باورهای محدودکننده‌ای بود سال‌ها مانع پیشرفتم در کسب‌وکار شده بودند. فوق‌العاده بود.»</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-secondary text-on-secondary flex items-center justify-center font-bold">ف.ر</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary">فاطمه رضایی</h4>
+<span class="text-body-sm text-on-surface-variant">دانش‌پذیر دوره ذهنیت رشد</span>
+</div>
+</div>
+</div>
+<div class="bg-surface p-8 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-4xl text-primary/30 mb-4 block">format_quote</span>
+<p class="text-body-md text-on-surface mb-6">«محتوای علمی، روان و کاربردی به همراه پشتیبانی دلسوزانه مربیان باعث شد تا بتوانم آرامش درونی از دست رفته‌ام را دوباره پیدا کنم.»</p>
+</div>
+<div class="flex items-center gap-4 pt-4 border-t border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-primary-container text-on-primary flex items-center justify-center font-bold">م.ک</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary">مهدی کریمی</h4>
+<span class="text-body-sm text-on-surface-variant">دانش‌پذیر دوره آرامش درونی</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Blog Section -->
+<section class="py-20 bg-surface" id="blog">
+<div class="max-w-7xl mx-auto px-4 md:px-space-xl">
+<div class="text-center max-w-2xl mx-auto mb-16">
+<span class="text-primary font-label-md text-label-md uppercase tracking-wider mb-2 block">مقالات و تازه‌ها</span>
+<h2 class="text-headline-lg font-headline-lg text-primary">مطالبی برای عمیق‌تر فکر کردن</h2>
+<p class="text-body-md text-on-surface-variant mt-3">نوشته‌هایی کوتاه و کاربردی برای ارتقای آگاهی، تمرکز و کیفیت زندگی روزمره</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Blog 1 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 flex flex-col group">
+<div class="h-52 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An editorial minimalist close-up shot of an elegant fountain pen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBScuiKo0UdiiNE0S0vj-YVKrNzenGs0reukFuJwDkYfGg9Ph_AJHGrhZ49bVZb1-gV3TwpKimHmp7qNVmQONt37y8GkKApjGzvN8Co23HZhQ1FaZEK_7PJbz2-iWXL_lLPohKewlBTMnINpxk6O1FVlRxD7K-UvI_nMWyKAh3kL9qXNpgNOHu5iDcPYBINP6dT-wYEtfYkH5bo62Np8UXrZLE-gVjZOHeZVDqhz53N">
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span>۵ دقیقه مطالعه</span>
+<span>•</span>
+<span>خودشناسی</span>
+</div>
+<a class="text-headline-sm font-headline-sm text-primary mb-3 hover:text-primary-container transition-colors block" href="#">چگونه ارزش‌های واقعی خود را در زندگی بشناسیم؟</a>
+<p class="text-body-sm text-on-surface-variant mb-6">نگاهی به روش‌های کاربردی برای کشف قطب‌نمای درونی و تصمیم‌گیری بر اساس ارزش‌های اصیل.</p>
+<a class="text-primary font-bold text-label-md flex items-center gap-1 mt-auto hover:gap-2 transition-all" href="#">
+<span>مطالعه مقاله</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Blog 2 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 flex flex-col group">
+<div class="h-52 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, modern photographic composition featuring a steaming ceramic teacup" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOf8AvrwQzwoMkkC2QEK-WlM7ATo_5B9eRM2mF8RhyZZqF-hNJFwiuzsqwcv8DB_738o5HDk4TTYEFQ-Eh2cETcvz3GXA1kOpKE17kbto0yg2pPSN9S-j8IBmSdq8kFQGl5Hbm9yg7NXm7X0FhAofWngJv8l9agYYuMxRJhdXU8EFo4QIsXbr68BtmjqH3SRDNY3xjHqSQmhMYY024E9tzWJslIu6bfKq2BHTv9Ajt">
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span>۷ دقیقه مطالعه</span>
+<span>•</span>
+<span>ذهن‌آگاهی</span>
+</div>
+<a class="text-headline-sm font-headline-sm text-primary mb-3 hover:text-primary-container transition-colors block" href="#">هنر رهایی از تله‌های ذهنی و افکار منفی</a>
+<p class="text-body-sm text-on-surface-variant mb-6">راهکارهای علمی برای آرام کردن ذهن پرمشغله و مدیریت افکار مزاحم در روزهای سخت.</p>
+<a class="text-primary font-bold text-label-md flex items-center gap-1 mt-auto hover:gap-2 transition-all" href="#">
+<span>مطالعه مقاله</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Blog 3 -->
+<div class="bg-surface-container-low rounded-2xl overflow-hidden border border-outline-variant/20 flex flex-col group">
+<div class="h-52 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An inspiring architectural and nature blend photograph" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBS3c3ztUdU4vrMdiuKeUrqKypBRmMtrtQsBbAlYfOd4U4eZIDW8UT_98CDxThvZ5teUH_28DHdzffKPBoyfmxGhUQUM18jwkbn18X9WE6lQtuCLxfzZYsYA13aaamNI3O1fVfA4P2lkmFt7f0yT98nkLJUm3mtyZPfEYi69bCI3aHTGgOG0xLyEWbrcOsMbeaeMFTSD_B0RaxVDleJSXi4uQn-5vNyRdOgB3aNpYZ-">
+</div>
+<div class="p-6 flex flex-col flex-grow">
+<div class="flex items-center gap-2 text-label-sm text-on-surface-variant mb-2">
+<span>۴ دقیقه مطالعه</span>
+<span>•</span>
+<span>رشد فردی</span>
+</div>
+<a class="text-headline-sm font-headline-sm text-primary mb-3 hover:text-primary-container transition-colors block" href="#">قدرت عادت‌های کوچک در ایجاد تغییرات بزرگ</a>
+<p class="text-body-sm text-on-surface-variant mb-6">چگونه با تغییرات جزئی اما مستمر در سبک زندگی، نتایج شگفت‌انگیزی خلق کنیم.</p>
+<a class="text-primary font-bold text-label-md flex items-center gap-1 mt-auto hover:gap-2 transition-all" href="#">
+<span>مطالعه مقاله</span>
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Footer -->
+<footer class="bg-surface-container-high dark:bg-inverse-surface border-t border-outline-variant/20 pt-16 pb-12">
+<div class="w-full px-4 md:px-space-xl py-space-lg max-w-7xl mx-auto flex flex-col gap-space-md">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-12 border-b border-outline-variant/20">
+<div class="md:col-span-1 flex flex-col gap-4">
+<span class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">رشدینو</span>
+<p class="text-body-sm text-on-surface-variant">رشدینو | مرجع تخصصی خودشناسی، توسعه فردی و خلق زندگی آگاهانه.</p>
+</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary dark:text-inverse-primary mb-4">دسترسی سریع</h4>
+<ul class="flex flex-col gap-3 text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">درباره ما</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">تماس با ما</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">قوانین و مقررات</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">سوالات متداول</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary dark:text-inverse-primary mb-4">دوره‌های محبوب</h4>
+<ul class="flex flex-col gap-3 text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">خودشناسی و کشف ارزش‌ها</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">ذهنیت رشد و باورها</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">قانون جذب و تمرکز</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">مدیریت احساسات</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-label-lg font-bold text-primary dark:text-inverse-primary mb-4">عضویت در خبرنامه</h4>
+<p class="text-body-sm text-on-surface-variant mb-4">برای دریافت مطالب آموزشی و تخفیف‌های ویژه همراه ما باشید.</p>
+<form class="flex gap-2">
+<input class="bg-surface px-4 py-2.5 rounded-xl border border-outline-variant/40 text-body-sm w-full focus:outline-none focus:border-primary" placeholder="ایمیل شما..." type="email">
+<button class="bg-primary text-on-primary px-4 py-2.5 rounded-xl font-label-md hover:bg-primary-container transition-colors" type="submit">عضویت</button>
+</form>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between items-center text-body-sm text-on-surface-variant">
+<p>تمامی حقوق محفوظ است © ۱۴۰۳ آوای درون</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">حریم خصوصی</a>
+<a class="hover:text-primary transition-colors" href="#">شرایط استفاده</a>
+</div>
+</div>
+</div>
+</footer>
+<!-- Interactive JS for Mobile Menu -->
+<script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const closeMobileMenu = document.getElementById('close-mobile-menu');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.remove('hidden');
+        });
+
+        closeMobileMenu.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+        });
+
+        // Close mobile menu when clicking any link inside
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+
+
+</body></html>
